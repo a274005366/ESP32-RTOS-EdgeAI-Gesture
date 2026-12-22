@@ -1,0 +1,12 @@
+Accuracy: 93.33%
+              precision    recall  f1-score   support
+
+        Idle       1.00      1.00      1.00         6
+    Vertical       1.00      1.00      1.00         6
+  Horizontal       0.86      1.00      0.92         6
+      Circle       1.00      0.83      0.91         6
+     Unknown       0.83      0.83      0.83         6
+
+    accuracy                           0.93        30
+   macro avg       0.94      0.93      0.93        30
+weighted avg       0.94      0.93      0.93        30

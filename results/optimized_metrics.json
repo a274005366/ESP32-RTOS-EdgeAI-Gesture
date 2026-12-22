@@ -1,0 +1,40 @@
+{
+    "baseline_accuracy": 0.8,
+    "optimized_accuracy": 0.9333333333333333,
+    "cv_accuracy": 0.95,
+    "feature_set": "enhanced",
+    "features": 81,
+    "parameters": {
+        "max_depth": 5,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "n_estimators": 20
+    },
+    "training_samples": 120,
+    "testing_samples": 30,
+    "total_tree_nodes": 270,
+    "search_summary": [
+        {
+            "feature_set": "basic",
+            "features": 36,
+            "cv_accuracy": 0.9416666666666668,
+            "parameters": {
+                "max_depth": 5,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "n_estimators": 20
+            }
+        },
+        {
+            "feature_set": "enhanced",
+            "features": 81,
+            "cv_accuracy": 0.95,
+            "parameters": {
+                "max_depth": 5,
+                "max_features": "sqrt",
+                "min_samples_leaf": 2,
+                "n_estimators": 20
+            }
+        }
+    ]
+}
