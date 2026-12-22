@@ -1,0 +1,11 @@
+{
+    "features": 81,
+    "classes": 5,
+    "trees": 20,
+    "total_nodes": 270,
+    "header_size_bytes": 24755,
+    "verification_samples": 1000,
+    "matching_predictions": 1000,
+    "max_probability_error": 0.0,
+    "verification": "Python tree logic PASS"
+}
