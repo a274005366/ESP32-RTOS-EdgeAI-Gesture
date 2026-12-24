@@ -1,0 +1,287 @@
+{
+  "song": "Motion Beat 01",
+  "bpm": 143.55,
+  "difficulty": "Hard",
+  "notes": [
+    {
+      "time_ms": 2276,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 3088,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 3913,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 5132,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 6397,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 7221,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 8034,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 9288,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 10519,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 11355,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 12179,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 13398,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 14663,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 15499,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 16335,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 17578,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 18797,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 19632,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 20457,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 21711,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 22953,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 23766,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 24590,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 25832,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 27074,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 27910,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 28735,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 29965,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 31219,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 32055,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 32879,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 34122,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 35376,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 36200,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 37013,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 38243,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 39497,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 40310,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 41134,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 42376,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 43619,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 44455,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 45291,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 46521,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 47763,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 48588,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 49435,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 50666,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 51908,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 52733,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 53557,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 54787,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 56053,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 56877,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 57702,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 58944,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 60151,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 61010,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 61846,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 63077,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 64331,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 65167,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 65991,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 67233,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 68476,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 69300,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 70113,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 71367,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 72609,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 73468,
+      "gesture": "Vertical"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "V0.11.1",
+  "window_size": 30,
+  "window_ms": 600,
+  "sample_interval_ms": 20,
+  "stride": 5,
+  "features": 81,
+  "classes": [
+    "Idle",
+    "Vertical",
+    "Horizontal",
+    "Circle",
+    "Unknown"
+  ],
+  "trees": 20,
+  "nodes": 1014,
+  "leaves": 517,
+  "header_bytes": 61336,
+  "header_kib": 59.8984375,
+  "header_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\include\\gesture_model_fast.h",
+  "verification_samples": 2250,
+  "matched_predictions": 2250,
+  "prediction_agreement": 1.0,
+  "max_probability_error": 2.220446049250313e-16
+}

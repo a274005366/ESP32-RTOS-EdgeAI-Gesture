@@ -1,0 +1,240 @@
+{
+  "version": "V0.11.0",
+  "window_size": 30,
+  "window_ms": 600,
+  "sample_interval_ms": 20,
+  "stride": 5,
+  "features": 81,
+  "trees": 20,
+  "confidence_threshold": 0.5,
+  "labels": [
+    "Idle",
+    "Vertical",
+    "Horizontal",
+    "Circle",
+    "Unknown"
+  ],
+  "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_fast_best.pkl",
+  "validation": {
+    "window_size": 30,
+    "window_ms": 600,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 1014,
+    "training_windows": 1350,
+    "training_seconds": 0.10739790002116933,
+    "pkl_size_bytes": 126289,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W30.pkl",
+    "samples": 450,
+    "raw_accuracy": 0.9488888888888889,
+    "accuracy": 0.9466666666666667,
+    "macro_f1": 0.9467947166540733,
+    "game_accuracy": 0.9666666666666667,
+    "game_unknown_rate": 0.03333333333333333,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.15555555555555556,
+    "mean_confidence": 0.9438241096866097,
+    "per_class_accuracy": {
+      "Idle": 0.9888888888888889,
+      "Vertical": 1.0,
+      "Horizontal": 0.9333333333333333,
+      "Circle": 0.9666666666666667,
+      "Unknown": 0.8444444444444444
+    },
+    "confusion_matrix": [
+      [
+        89,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        90,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        84,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        87,
+        3
+      ],
+      [
+        0,
+        0,
+        13,
+        1,
+        76
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.994413407821229,
+        "support": 90.0
+      },
+      "Vertical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 90.0
+      },
+      "Horizontal": {
+        "precision": 0.865979381443299,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.8983957219251337,
+        "support": 90.0
+      },
+      "Circle": {
+        "precision": 0.9886363636363636,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9775280898876404,
+        "support": 90.0
+      },
+      "Unknown": {
+        "precision": 0.8837209302325582,
+        "recall": 0.8444444444444444,
+        "f1-score": 0.8636363636363636,
+        "support": 90.0
+      },
+      "accuracy": 0.9466666666666667,
+      "macro avg": {
+        "precision": 0.9476673350624442,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9467947166540733,
+        "support": 450.0
+      },
+      "weighted avg": {
+        "precision": 0.9476673350624442,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9467947166540734,
+        "support": 450.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 600.0,
+    "transition_p95_ms": 700.0,
+    "transition_unknown_rate": 0.09212962962962964,
+    "selection_score": 0.9172222222222223
+  },
+  "test": {
+    "samples": 450,
+    "raw_accuracy": 0.9111111111111111,
+    "accuracy": 0.9155555555555556,
+    "macro_f1": 0.9159126431730732,
+    "game_accuracy": 0.9222222222222223,
+    "game_unknown_rate": 0.05925925925925926,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.18888888888888888,
+    "mean_confidence": 0.8918898148148148,
+    "per_class_accuracy": {
+      "Idle": 1.0,
+      "Vertical": 0.9,
+      "Horizontal": 0.9111111111111111,
+      "Circle": 0.9555555555555556,
+      "Unknown": 0.8111111111111111
+    },
+    "confusion_matrix": [
+      [
+        90,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        81,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        82,
+        5,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        86,
+        4
+      ],
+      [
+        0,
+        1,
+        15,
+        1,
+        73
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 90.0
+      },
+      "Vertical": {
+        "precision": 0.9878048780487805,
+        "recall": 0.9,
+        "f1-score": 0.9418604651162791,
+        "support": 90.0
+      },
+      "Horizontal": {
+        "precision": 0.845360824742268,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.8770053475935828,
+        "support": 90.0
+      },
+      "Circle": {
+        "precision": 0.9347826086956522,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.945054945054945,
+        "support": 90.0
+      },
+      "Unknown": {
+        "precision": 0.8202247191011236,
+        "recall": 0.8111111111111111,
+        "f1-score": 0.8156424581005587,
+        "support": 90.0
+      },
+      "accuracy": 0.9155555555555556,
+      "macro avg": {
+        "precision": 0.917634606117565,
+        "recall": 0.9155555555555555,
+        "f1-score": 0.9159126431730732,
+        "support": 450.0
+      },
+      "weighted avg": {
+        "precision": 0.9176346061175649,
+        "recall": 0.9155555555555556,
+        "f1-score": 0.9159126431730732,
+        "support": 450.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 700.0,
+    "transition_p95_ms": 1000.0,
+    "transition_unknown_rate": 0.17592592592592593
+  }
+}

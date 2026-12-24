@@ -1,0 +1,239 @@
+{
+  "song": "Motion Beat 01",
+  "bpm": 143.55,
+  "difficulty": "Easy",
+  "notes": [
+    {
+      "time_ms": 2276,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 3483,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 4737,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 5979,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 7221,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 8440,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 9694,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 10937,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 12179,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 13398,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 14663,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 15906,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 17148,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 18390,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 19632,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 20875,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 22117,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 23359,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 24590,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 25832,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 27074,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 28317,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 29571,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 30801,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 32055,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 33286,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 34551,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 35782,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 37013,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 38243,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 39497,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 40728,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 41970,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 43201,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 44455,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 45697,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 46939,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 48170,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 49435,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 50666,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 51908,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 53127,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 54381,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 55635,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 56877,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 58108,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 59350,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 60581,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 61846,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 63077,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 64331,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 65573,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 66804,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 68069,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 69300,
+      "gesture": "Horizontal"
+    },
+    {
+      "time_ms": 70542,
+      "gesture": "Circle"
+    },
+    {
+      "time_ms": 71784,
+      "gesture": "Vertical"
+    },
+    {
+      "time_ms": 73015,
+      "gesture": "Horizontal"
+    }
+  ]
+}

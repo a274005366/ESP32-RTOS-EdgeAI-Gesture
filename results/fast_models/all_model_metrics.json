@@ -1,0 +1,587 @@
+{
+  "W100": {
+    "window_size": 100,
+    "window_ms": 2000,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 274,
+    "training_windows": 90,
+    "training_seconds": 0.05859490000875667,
+    "pkl_size_bytes": 39249,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W100.pkl",
+    "samples": 30,
+    "raw_accuracy": 0.9666666666666667,
+    "accuracy": 0.9666666666666667,
+    "macro_f1": 0.9664335664335665,
+    "game_accuracy": 1.0,
+    "game_unknown_rate": 0.0,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.16666666666666666,
+    "mean_confidence": 0.9019444444444443,
+    "per_class_accuracy": {
+      "Idle": 1.0,
+      "Vertical": 1.0,
+      "Horizontal": 1.0,
+      "Circle": 1.0,
+      "Unknown": 0.8333333333333334
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        5
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Vertical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Horizontal": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "Circle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Unknown": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9714285714285715,
+        "recall": 0.9666666666666666,
+        "f1-score": 0.9664335664335665,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9714285714285714,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9664335664335665,
+        "support": 30.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 0.875,
+    "transition_median_ms": 1500.0,
+    "transition_p95_ms": 2000.0,
+    "transition_unknown_rate": 0.17291666666666664,
+    "selection_score": 0.8104166666666667
+  },
+  "W50": {
+    "window_size": 50,
+    "window_ms": 1000,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 602,
+    "training_windows": 990,
+    "training_seconds": 0.0313919999753125,
+    "pkl_size_bytes": 80561,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W50.pkl",
+    "samples": 330,
+    "raw_accuracy": 0.9545454545454546,
+    "accuracy": 0.9545454545454546,
+    "macro_f1": 0.9544172661870503,
+    "game_accuracy": 0.9797979797979798,
+    "game_unknown_rate": 0.020202020202020204,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.16666666666666666,
+    "mean_confidence": 0.9411565656565656,
+    "per_class_accuracy": {
+      "Idle": 1.0,
+      "Vertical": 1.0,
+      "Horizontal": 0.9393939393939394,
+      "Circle": 1.0,
+      "Unknown": 0.8333333333333334
+    },
+    "confusion_matrix": [
+      [
+        66,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        66,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        62,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        0,
+        55
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 66.0
+      },
+      "Vertical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 66.0
+      },
+      "Horizontal": {
+        "precision": 0.8493150684931506,
+        "recall": 0.9393939393939394,
+        "f1-score": 0.8920863309352518,
+        "support": 66.0
+      },
+      "Circle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 66.0
+      },
+      "Unknown": {
+        "precision": 0.9322033898305084,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.88,
+        "support": 66.0
+      },
+      "accuracy": 0.9545454545454546,
+      "macro avg": {
+        "precision": 0.9563036916647318,
+        "recall": 0.9545454545454545,
+        "f1-score": 0.9544172661870503,
+        "support": 330.0
+      },
+      "weighted avg": {
+        "precision": 0.9563036916647318,
+        "recall": 0.9545454545454546,
+        "f1-score": 0.9544172661870503,
+        "support": 330.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 900.0,
+    "transition_p95_ms": 1100.0,
+    "transition_unknown_rate": 0.12546296296296297,
+    "selection_score": 0.8925757575757576
+  },
+  "W30": {
+    "window_size": 30,
+    "window_ms": 600,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 1014,
+    "training_windows": 1350,
+    "training_seconds": 0.10739790002116933,
+    "pkl_size_bytes": 126289,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W30.pkl",
+    "samples": 450,
+    "raw_accuracy": 0.9488888888888889,
+    "accuracy": 0.9466666666666667,
+    "macro_f1": 0.9467947166540733,
+    "game_accuracy": 0.9666666666666667,
+    "game_unknown_rate": 0.03333333333333333,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.15555555555555556,
+    "mean_confidence": 0.9438241096866097,
+    "per_class_accuracy": {
+      "Idle": 0.9888888888888889,
+      "Vertical": 1.0,
+      "Horizontal": 0.9333333333333333,
+      "Circle": 0.9666666666666667,
+      "Unknown": 0.8444444444444444
+    },
+    "confusion_matrix": [
+      [
+        89,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        90,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        84,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        87,
+        3
+      ],
+      [
+        0,
+        0,
+        13,
+        1,
+        76
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.994413407821229,
+        "support": 90.0
+      },
+      "Vertical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 90.0
+      },
+      "Horizontal": {
+        "precision": 0.865979381443299,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.8983957219251337,
+        "support": 90.0
+      },
+      "Circle": {
+        "precision": 0.9886363636363636,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9775280898876404,
+        "support": 90.0
+      },
+      "Unknown": {
+        "precision": 0.8837209302325582,
+        "recall": 0.8444444444444444,
+        "f1-score": 0.8636363636363636,
+        "support": 90.0
+      },
+      "accuracy": 0.9466666666666667,
+      "macro avg": {
+        "precision": 0.9476673350624442,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9467947166540733,
+        "support": 450.0
+      },
+      "weighted avg": {
+        "precision": 0.9476673350624442,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9467947166540734,
+        "support": 450.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 600.0,
+    "transition_p95_ms": 700.0,
+    "transition_unknown_rate": 0.09212962962962964,
+    "selection_score": 0.9172222222222223
+  },
+  "W25": {
+    "window_size": 25,
+    "window_ms": 500,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 1248,
+    "training_windows": 1440,
+    "training_seconds": 0.05252850003307685,
+    "pkl_size_bytes": 151345,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W25.pkl",
+    "samples": 480,
+    "raw_accuracy": 0.9479166666666666,
+    "accuracy": 0.9395833333333333,
+    "macro_f1": 0.9398125583904765,
+    "game_accuracy": 0.9618055555555556,
+    "game_unknown_rate": 0.034722222222222224,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.15625,
+    "mean_confidence": 0.9299730398807209,
+    "per_class_accuracy": {
+      "Idle": 0.96875,
+      "Vertical": 1.0,
+      "Horizontal": 0.9375,
+      "Circle": 0.9479166666666666,
+      "Unknown": 0.84375
+    },
+    "confusion_matrix": [
+      [
+        93,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        96,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        90,
+        0,
+        6
+      ],
+      [
+        0,
+        1,
+        0,
+        91,
+        4
+      ],
+      [
+        0,
+        0,
+        13,
+        2,
+        81
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1-score": 0.9841269841269841,
+        "support": 96.0
+      },
+      "Vertical": {
+        "precision": 0.9896907216494846,
+        "recall": 1.0,
+        "f1-score": 0.9948186528497409,
+        "support": 96.0
+      },
+      "Horizontal": {
+        "precision": 0.8737864077669902,
+        "recall": 0.9375,
+        "f1-score": 0.9045226130653267,
+        "support": 96.0
+      },
+      "Circle": {
+        "precision": 0.978494623655914,
+        "recall": 0.9479166666666666,
+        "f1-score": 0.9629629629629629,
+        "support": 96.0
+      },
+      "Unknown": {
+        "precision": 0.8617021276595744,
+        "recall": 0.84375,
+        "f1-score": 0.8526315789473684,
+        "support": 96.0
+      },
+      "accuracy": 0.9395833333333333,
+      "macro avg": {
+        "precision": 0.9407347761463927,
+        "recall": 0.9395833333333332,
+        "f1-score": 0.9398125583904765,
+        "support": 480.0
+      },
+      "weighted avg": {
+        "precision": 0.9407347761463927,
+        "recall": 0.9395833333333333,
+        "f1-score": 0.9398125583904766,
+        "support": 480.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 600.0,
+    "transition_p95_ms": 600.0,
+    "transition_unknown_rate": 0.11481481481481481,
+    "selection_score": 0.915
+  },
+  "W20": {
+    "window_size": 20,
+    "window_ms": 400,
+    "sample_interval_ms": 20,
+    "stride": 5,
+    "features": 81,
+    "trees": 20,
+    "nodes": 1660,
+    "training_windows": 1530,
+    "training_seconds": 0.0460068000247702,
+    "pkl_size_bytes": 194913,
+    "model_path": "C:\\Users\\user\\Documents\\PlatformIO\\Projects\\final02\\models\\fast_models\\gesture_model_W20.pkl",
+    "samples": 510,
+    "raw_accuracy": 0.9352941176470588,
+    "accuracy": 0.9274509803921569,
+    "macro_f1": 0.9279680135755326,
+    "game_accuracy": 0.9411764705882353,
+    "game_unknown_rate": 0.042483660130718956,
+    "idle_false_trigger_rate": 0.0,
+    "unknown_false_trigger_rate": 0.13725490196078433,
+    "mean_confidence": 0.9005093485454816,
+    "per_class_accuracy": {
+      "Idle": 0.9509803921568627,
+      "Vertical": 1.0,
+      "Horizontal": 0.9509803921568627,
+      "Circle": 0.8725490196078431,
+      "Unknown": 0.8627450980392157
+    },
+    "confusion_matrix": [
+      [
+        97,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        102,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        97,
+        0,
+        5
+      ],
+      [
+        0,
+        5,
+        0,
+        89,
+        8
+      ],
+      [
+        0,
+        0,
+        14,
+        0,
+        88
+      ]
+    ],
+    "classification_report": {
+      "Idle": {
+        "precision": 1.0,
+        "recall": 0.9509803921568627,
+        "f1-score": 0.9748743718592965,
+        "support": 102.0
+      },
+      "Vertical": {
+        "precision": 0.9532710280373832,
+        "recall": 1.0,
+        "f1-score": 0.9760765550239234,
+        "support": 102.0
+      },
+      "Horizontal": {
+        "precision": 0.8738738738738738,
+        "recall": 0.9509803921568627,
+        "f1-score": 0.9107981220657277,
+        "support": 102.0
+      },
+      "Circle": {
+        "precision": 1.0,
+        "recall": 0.8725490196078431,
+        "f1-score": 0.9319371727748691,
+        "support": 102.0
+      },
+      "Unknown": {
+        "precision": 0.8301886792452831,
+        "recall": 0.8627450980392157,
+        "f1-score": 0.8461538461538461,
+        "support": 102.0
+      },
+      "accuracy": 0.9274509803921569,
+      "macro avg": {
+        "precision": 0.9314667162313081,
+        "recall": 0.9274509803921568,
+        "f1-score": 0.9279680135755326,
+        "support": 510.0
+      },
+      "weighted avg": {
+        "precision": 0.9314667162313081,
+        "recall": 0.9274509803921569,
+        "f1-score": 0.9279680135755325,
+        "support": 510.0
+      }
+    },
+    "transition_pairs": 216,
+    "transition_success_rate": 1.0,
+    "transition_median_ms": 500.0,
+    "transition_p95_ms": 500.0,
+    "transition_unknown_rate": 0.09791666666666668,
+    "selection_score": 0.9166666666666667
+  }
+}
