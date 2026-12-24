@@ -1,4 +1,3 @@
-
 #include <Arduino.h>
 #include <Wire.h>
 #include <Adafruit_MPU6050.h>
@@ -6,16 +5,19 @@
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
 #include <freertos/queue.h>
+#include <freertos/semphr.h>
 #include <esp_timer.h>
 #include <math.h>
 #include <string.h>
 #include "gesture_model.h"
 
 // =====================================
-// V0.7 FreeRTOS + Edge AI
-// Performance Monitoring & Stability
+// V0.9.0 Motion Beat
+// Motion Detection & Physical Button
+// FreeRTOS + Edge AI
 // =====================================
 
+// Hardware
 #define SDA_PIN 21
 #define SCL_PIN 22
 
@@ -23,6 +25,9 @@
 #define LED2 26
 #define LED3 27
 
+#define BUTTON_PIN 32
+
+// AI configuration
 #define SAMPLE_MS 20
 #define SAMPLES 100
 #define STRIDE 10
@@ -30,11 +35,30 @@
 
 #define CONFIDENCE_THRESHOLD 0.50f
 #define STABLE_COUNT 2
+
 #define REPORT_MS 10000
 #define RESULT_TIMEOUT_MS 3000
 
-static_assert(AI_FEATURES == 81,
-              "Model must use 81 features");
+// Button configuration
+#define BUTTON_SAMPLE_MS 10
+#define BUTTON_DEBOUNCE_MS 30
+
+// Motion detection configuration
+#define GRAVITY 9.81f
+
+#define MOTION_ACC_START 1.5f
+#define MOTION_GYRO_START 0.8f
+
+#define MOTION_ACC_STOP 0.9f
+#define MOTION_GYRO_STOP 0.35f
+
+#define MOTION_START_COUNT 3
+#define MOTION_STOP_COUNT 10
+
+static_assert(
+    AI_FEATURES == 81,
+    "Model must use 81 features"
+);
 
 Adafruit_MPU6050 mpu;
 
@@ -76,6 +100,29 @@ struct PerformanceStats {
     uint32_t inferenceMax = 0;
 
     uint32_t gestureCount[5] = {0};
+
+    uint32_t motionStarts = 0;
+    uint32_t motionEnds = 0;
+    uint32_t motionCancels = 0;
+
+    uint32_t buttonPresses = 0;
+};
+
+struct MotionState {
+
+    bool active = false;
+
+    uint32_t id = 0;
+
+    uint32_t startTime = 0;
+    uint32_t startCandidateTime = 0;
+    uint32_t stopCandidateTime = 0;
+
+    int startCount = 0;
+    int stopCount = 0;
+
+    float accelerationDeviation = 0;
+    float gyroMagnitude = 0;
 };
 
 PerformanceStats stats;
@@ -83,17 +130,42 @@ PerformanceStats stats;
 portMUX_TYPE statsMux =
     portMUX_INITIALIZER_UNLOCKED;
 
-QueueHandle_t sensorQueue;
-QueueHandle_t resultQueue;
+QueueHandle_t sensorQueue = nullptr;
+QueueHandle_t resultQueue = nullptr;
+
+SemaphoreHandle_t serialMutex = nullptr;
 
 TaskHandle_t sensorHandle = nullptr;
 TaskHandle_t aiHandle = nullptr;
 TaskHandle_t ledHandle = nullptr;
 TaskHandle_t monitorHandle = nullptr;
+TaskHandle_t buttonHandle = nullptr;
+
+// =====================================
+// Thread-safe Serial output
+// =====================================
+
+void serialPrintSafe(const char *message) {
+
+    if (serialMutex == nullptr) {
+        Serial.print(message);
+        return;
+    }
+
+    if (xSemaphoreTake(
+        serialMutex,
+        portMAX_DELAY
+    ) == pdTRUE) {
+
+        Serial.print(message);
+
+        xSemaphoreGive(serialMutex);
+    }
+}
 
 // =====================================
 // Feature extraction
-// Same order as optimize_model.py
+// Same feature order as optimize_model.py
 // =====================================
 
 void extractFeatures(
@@ -142,7 +214,9 @@ void extractFeatures(
             variance += d * d;
         }
 
-        double sd = sqrt(variance / SAMPLES);
+        double sd = sqrt(
+            variance / SAMPLES
+        );
 
         means[a] = mean;
         stds[a] = sd;
@@ -151,8 +225,12 @@ void extractFeatures(
         features[index++] = sd;
         features[index++] = minimum;
         features[index++] = maximum;
-        features[index++] = maximum - minimum;
-        features[index++] = sqrt(sumSq / SAMPLES);
+
+        features[index++] =
+            maximum - minimum;
+
+        features[index++] =
+            sqrt(sumSq / SAMPLES);
     }
 
     // ---------------------------------
@@ -194,10 +272,12 @@ void extractFeatures(
         }
 
         for (int i = 0; i < 50; i++) {
+
             firstHalf += data[i][a];
         }
 
         for (int i = 50; i < 100; i++) {
+
             secondHalf += data[i][a];
         }
 
@@ -208,7 +288,10 @@ void extractFeatures(
             absSum / (SAMPLES - 1);
 
         features[index++] =
-            sqrt(diffVariance / (SAMPLES - 1));
+            sqrt(
+                diffVariance /
+                (SAMPLES - 1)
+            );
 
         features[index++] = firstHalf;
         features[index++] = secondHalf;
@@ -244,6 +327,7 @@ void extractFeatures(
             sum += m;
 
             if (m > maximum) {
+
                 maximum = m;
             }
         }
@@ -271,6 +355,7 @@ void extractFeatures(
     // ---------------------------------
 
     const int pairs[9][2] = {
+
         {0, 1}, {0, 2}, {1, 2},
         {3, 4}, {3, 5}, {4, 5},
         {0, 3}, {1, 4}, {2, 5}
@@ -281,8 +366,10 @@ void extractFeatures(
         int a = pairs[p][0];
         int b = pairs[p][1];
 
-        if (stds[a] < 1e-8 ||
-            stds[b] < 1e-8) {
+        if (
+            stds[a] < 1e-8 ||
+            stds[b] < 1e-8
+        ) {
 
             features[index++] = 0.0f;
 
@@ -315,13 +402,235 @@ void extractFeatures(
 }
 
 // =====================================
+// Motion Detection
+// =====================================
+
+void updateMotion(
+    MotionState &motion,
+    const SensorData &sample
+) {
+
+    float ax = sample.value[0];
+    float ay = sample.value[1];
+    float az = sample.value[2];
+
+    float gx = sample.value[3];
+    float gy = sample.value[4];
+    float gz = sample.value[5];
+
+    float accelerationMagnitude = sqrtf(
+        ax * ax +
+        ay * ay +
+        az * az
+    );
+
+    float gyroMagnitude = sqrtf(
+        gx * gx +
+        gy * gy +
+        gz * gz
+    );
+
+    float accelerationDeviation = fabsf(
+        accelerationMagnitude - GRAVITY
+    );
+
+    motion.accelerationDeviation =
+        accelerationDeviation;
+
+    motion.gyroMagnitude =
+        gyroMagnitude;
+
+    bool moving = (
+
+        accelerationDeviation >=
+            MOTION_ACC_START ||
+
+        gyroMagnitude >=
+            MOTION_GYRO_START
+    );
+
+    bool resting = (
+
+        accelerationDeviation <=
+            MOTION_ACC_STOP &&
+
+        gyroMagnitude <=
+            MOTION_GYRO_STOP
+    );
+
+    char message[200];
+
+    // ---------------------------------
+    // Waiting for motion
+    // ---------------------------------
+
+    if (!motion.active) {
+
+        if (moving) {
+
+            if (motion.startCount == 0) {
+
+                motion.startCandidateTime =
+                    sample.timestamp;
+            }
+
+            motion.startCount++;
+
+            if (
+                motion.startCount >=
+                MOTION_START_COUNT
+            ) {
+
+                motion.active = true;
+                motion.id++;
+
+                motion.startTime =
+                    motion.startCandidateTime;
+
+                motion.startCount = 0;
+                motion.stopCount = 0;
+
+                portENTER_CRITICAL(
+                    &statsMux
+                );
+
+                stats.motionStarts++;
+
+                portEXIT_CRITICAL(
+                    &statsMux
+                );
+
+                snprintf(
+                    message,
+                    sizeof(message),
+
+                    "MOTION,START,%lu,%lu\n",
+
+                    (unsigned long)motion.id,
+
+                    (unsigned long)
+                        motion.startTime
+                );
+
+                serialPrintSafe(message);
+            }
+
+        } else {
+
+            motion.startCount = 0;
+        }
+
+        return;
+    }
+
+    // ---------------------------------
+    // Waiting for motion to finish
+    // ---------------------------------
+
+    if (resting) {
+
+        if (motion.stopCount == 0) {
+
+            motion.stopCandidateTime =
+                sample.timestamp;
+        }
+
+        motion.stopCount++;
+
+        if (
+            motion.stopCount >=
+            MOTION_STOP_COUNT
+        ) {
+
+            uint32_t endTime =
+                motion.stopCandidateTime;
+
+            uint32_t confirmedTime =
+                sample.timestamp;
+
+            snprintf(
+                message,
+                sizeof(message),
+
+                "MOTION,END,%lu,%lu,%lu\n",
+
+                (unsigned long)motion.id,
+                (unsigned long)endTime,
+                (unsigned long)confirmedTime
+            );
+
+            serialPrintSafe(message);
+
+            motion.active = false;
+
+            motion.startCount = 0;
+            motion.stopCount = 0;
+
+            portENTER_CRITICAL(
+                &statsMux
+            );
+
+            stats.motionEnds++;
+
+            portEXIT_CRITICAL(
+                &statsMux
+            );
+        }
+
+    } else {
+
+        motion.stopCount = 0;
+    }
+}
+
+// =====================================
+// Cancel motion after sampling error
+// =====================================
+
+void cancelMotion(
+    MotionState &motion,
+    uint32_t timestamp
+) {
+
+    if (motion.active) {
+
+        char message[160];
+
+        snprintf(
+            message,
+            sizeof(message),
+
+            "MOTION,CANCEL,%lu,%lu,"
+            "TIMING_ERROR\n",
+
+            (unsigned long)motion.id,
+            (unsigned long)timestamp
+        );
+
+        serialPrintSafe(message);
+
+        portENTER_CRITICAL(&statsMux);
+
+        stats.motionCancels++;
+
+        portEXIT_CRITICAL(&statsMux);
+    }
+
+    motion.active = false;
+
+    motion.startCount = 0;
+    motion.stopCount = 0;
+}
+
+// =====================================
 // Task 1: Sensor Task
 // Priority 3
 // =====================================
 
 void sensorTask(void *parameter) {
 
-    TickType_t lastWake = xTaskGetTickCount();
+    TickType_t lastWake =
+        xTaskGetTickCount();
 
     sensors_event_t acc;
     sensors_event_t gyro;
@@ -332,23 +641,40 @@ void sensorTask(void *parameter) {
     while (true) {
 
         bool valid =
-            mpu.getEvent(&acc, &gyro, &temp);
+            mpu.getEvent(
+                &acc,
+                &gyro,
+                &temp
+            );
 
         sample.timestamp = millis();
 
         if (valid) {
 
-            sample.value[0] = acc.acceleration.x;
-            sample.value[1] = acc.acceleration.y;
-            sample.value[2] = acc.acceleration.z;
+            sample.value[0] =
+                acc.acceleration.x;
 
-            sample.value[3] = gyro.gyro.x;
-            sample.value[4] = gyro.gyro.y;
-            sample.value[5] = gyro.gyro.z;
+            sample.value[1] =
+                acc.acceleration.y;
+
+            sample.value[2] =
+                acc.acceleration.z;
+
+            sample.value[3] =
+                gyro.gyro.x;
+
+            sample.value[4] =
+                gyro.gyro.y;
+
+            sample.value[5] =
+                gyro.gyro.z;
 
             for (int i = 0; i < AXES; i++) {
 
-                if (!isfinite(sample.value[i])) {
+                if (
+                    !isfinite(sample.value[i])
+                ) {
+
                     valid = false;
                 }
             }
@@ -359,6 +685,7 @@ void sensorTask(void *parameter) {
         if (valid) {
 
             sent = (
+
                 xQueueSend(
                     sensorQueue,
                     &sample,
@@ -376,6 +703,7 @@ void sensorTask(void *parameter) {
             stats.sensorSamples++;
 
             if (!sent) {
+
                 stats.droppedSamples++;
             }
 
@@ -401,10 +729,13 @@ void sensorTask(void *parameter) {
 void aiTask(void *parameter) {
 
     static float window[SAMPLES][AXES];
+
     static float features[AI_FEATURES];
 
     SensorData sample;
     AIResult result;
+
+    MotionState motion;
 
     int count = 0;
 
@@ -412,43 +743,71 @@ void aiTask(void *parameter) {
     bool hasPrevious = false;
 
     int stableGesture = 0;
+
     int candidateGesture = -1;
     int candidateCount = 0;
 
+    char message[400];
+
     while (true) {
 
-        if (xQueueReceive(
-            sensorQueue,
-            &sample,
-            portMAX_DELAY
-        ) != pdTRUE) {
+        if (
+            xQueueReceive(
+                sensorQueue,
+                &sample,
+                portMAX_DELAY
+            ) != pdTRUE
+        ) {
 
             continue;
         }
 
+        // ---------------------------------
         // Check sample timing
+        // ---------------------------------
 
         if (hasPrevious) {
 
             uint32_t dt =
-                sample.timestamp - previousTime;
+                sample.timestamp -
+                previousTime;
 
             if (dt < 15 || dt > 25) {
 
                 count = 0;
+
                 candidateCount = 0;
                 candidateGesture = -1;
 
-                portENTER_CRITICAL(&statsMux);
+                cancelMotion(
+                    motion,
+                    sample.timestamp
+                );
+
+                portENTER_CRITICAL(
+                    &statsMux
+                );
 
                 stats.timingErrors++;
 
-                portEXIT_CRITICAL(&statsMux);
+                portEXIT_CRITICAL(
+                    &statsMux
+                );
             }
         }
 
         previousTime = sample.timestamp;
         hasPrevious = true;
+
+        // ---------------------------------
+        // Motion detection at 50 Hz
+        // ---------------------------------
+
+        updateMotion(motion, sample);
+
+        // ---------------------------------
+        // Store sensor data
+        // ---------------------------------
 
         for (int a = 0; a < AXES; a++) {
 
@@ -459,63 +818,117 @@ void aiTask(void *parameter) {
         count++;
 
         if (count < SAMPLES) {
+
             continue;
         }
 
+        // ---------------------------------
         // Feature extraction
+        // ---------------------------------
 
-        int64_t t0 = esp_timer_get_time();
+        int64_t t0 =
+            esp_timer_get_time();
 
-        extractFeatures(window, features);
+        extractFeatures(
+            window,
+            features
+        );
 
-        int64_t t1 = esp_timer_get_time();
+        int64_t t1 =
+            esp_timer_get_time();
 
+        // ---------------------------------
         // Random Forest inference
+        // ---------------------------------
 
         float confidence = 0;
 
-        int prediction = predictGesture(
-            features,
-            &confidence
-        );
+        int prediction =
+            predictGesture(
+                features,
+                &confidence
+            );
 
-        int64_t t2 = esp_timer_get_time();
+        int64_t t2 =
+            esp_timer_get_time();
 
-        // Confidence filtering
+        uint32_t predictionTime =
+            millis();
+
+        // Defensive validation
+
+        if (
+            prediction < 0 ||
+            prediction > 4 ||
+            !isfinite(confidence)
+        ) {
+
+            prediction = 4;
+            confidence = 0;
+        }
+
+        // ---------------------------------
+        // Original confidence filtering
+        // ---------------------------------
 
         bool lowConfidence =
-            confidence < CONFIDENCE_THRESHOLD;
+            confidence <
+            CONFIDENCE_THRESHOLD;
 
-        int filteredGesture = prediction;
+        int filteredGesture =
+            prediction;
 
         if (lowConfidence) {
+
             filteredGesture = 4;
         }
 
-        // Gesture stabilization
+        // ---------------------------------
+        // Original gesture stabilization
+        // ---------------------------------
 
-        if (filteredGesture == candidateGesture) {
+        if (
+            filteredGesture ==
+            candidateGesture
+        ) {
 
-            if (candidateCount < STABLE_COUNT) {
+            if (
+                candidateCount <
+                STABLE_COUNT
+            ) {
+
                 candidateCount++;
             }
 
         } else {
 
-            candidateGesture = filteredGesture;
+            candidateGesture =
+                filteredGesture;
+
             candidateCount = 1;
         }
 
-        if (candidateCount >= STABLE_COUNT) {
+        if (
+            candidateCount >=
+            STABLE_COUNT
+        ) {
 
-            stableGesture = candidateGesture;
+            stableGesture =
+                candidateGesture;
         }
 
+        // ---------------------------------
         // Prepare AI result
+        // ---------------------------------
 
-        result.rawGesture = prediction;
-        result.gesture = stableGesture;
-        result.confidence = confidence;
+        result.rawGesture =
+            prediction;
+
+        result.gesture =
+            stableGesture;
+
+        result.confidence =
+            confidence;
 
         result.featureTime =
             (uint32_t)(t1 - t0);
@@ -523,68 +936,153 @@ void aiTask(void *parameter) {
         result.inferenceTime =
             (uint32_t)(t2 - t1);
 
+        // ---------------------------------
         // Update performance statistics
+        // ---------------------------------
 
         portENTER_CRITICAL(&statsMux);
 
         stats.aiCount++;
 
         if (lowConfidence) {
+
             stats.lowConfidence++;
         }
 
-        stats.featureTotal += result.featureTime;
-        stats.inferenceTotal += result.inferenceTime;
+        stats.featureTotal +=
+            result.featureTime;
 
-        if (result.featureTime < stats.featureMin) {
-            stats.featureMin = result.featureTime;
+        stats.inferenceTotal +=
+            result.inferenceTime;
+
+        if (
+            result.featureTime <
+            stats.featureMin
+        ) {
+
+            stats.featureMin =
+                result.featureTime;
         }
 
-        if (result.featureTime > stats.featureMax) {
-            stats.featureMax = result.featureTime;
+        if (
+            result.featureTime >
+            stats.featureMax
+        ) {
+
+            stats.featureMax =
+                result.featureTime;
         }
 
-        if (result.inferenceTime < stats.inferenceMin) {
-            stats.inferenceMin = result.inferenceTime;
+        if (
+            result.inferenceTime <
+            stats.inferenceMin
+        ) {
+
+            stats.inferenceMin =
+                result.inferenceTime;
         }
 
-        if (result.inferenceTime > stats.inferenceMax) {
-            stats.inferenceMax = result.inferenceTime;
+        if (
+            result.inferenceTime >
+            stats.inferenceMax
+        ) {
+
+            stats.inferenceMax =
+                result.inferenceTime;
         }
 
-        stats.gestureCount[stableGesture]++;
+        stats.gestureCount[
+            stableGesture
+        ]++;
 
         portEXIT_CRITICAL(&statsMux);
 
-        // Send result to LED task
+        // ---------------------------------
+        // Send result to LED Task
+        // ---------------------------------
 
         xQueueOverwrite(
             resultQueue,
             &result
         );
 
-        // Real-time serial output
+        // ---------------------------------
+        // Original V0.7 Serial format
+        // Compatible with evaluate_device.py
+        // ---------------------------------
 
-        Serial.printf(
+        snprintf(
+            message,
+            sizeof(message),
+
             "Raw: %s | Output: %s"
             " | Conf: %.1f%%"
             " | Feature: %lu us"
             " | AI: %lu us\n",
 
             AI_LABELS[prediction],
+
             AI_LABELS[stableGesture],
 
             confidence * 100.0f,
 
-            (unsigned long)result.featureTime,
-            (unsigned long)result.inferenceTime
+            (unsigned long)
+                result.featureTime,
+
+            (unsigned long)
+                result.inferenceTime
         );
 
+        serialPrintSafe(message);
+
+        // ---------------------------------
+        // Motion Beat prediction telemetry
+        // ---------------------------------
+
+        if (motion.active) {
+
+            uint32_t elapsed =
+                predictionTime -
+                motion.startTime;
+
+            snprintf(
+                message,
+                sizeof(message),
+
+                "PRED,%lu,%lu,%lu,"
+                "%s,%s,%.3f,%lu\n",
+
+                (unsigned long)
+                    motion.id,
+
+                (unsigned long)
+                    sample.timestamp,
+
+                (unsigned long)
+                    predictionTime,
+
+                AI_LABELS[prediction],
+
+                AI_LABELS[stableGesture],
+
+                confidence,
+
+                (unsigned long)
+                    elapsed
+            );
+
+            serialPrintSafe(message);
+        }
+
+        // ---------------------------------
         // Sliding window: 90% overlap
+        // ---------------------------------
 
         memmove(
             window,
+
             window + STRIDE,
+
             (SAMPLES - STRIDE) *
             sizeof(window[0])
         );
@@ -599,9 +1097,20 @@ void aiTask(void *parameter) {
 
 void setLEDs(bool a, bool b, bool c) {
 
-    digitalWrite(LED1, a ? HIGH : LOW);
-    digitalWrite(LED2, b ? HIGH : LOW);
-    digitalWrite(LED3, c ? HIGH : LOW);
+    digitalWrite(
+        LED1,
+        a ? HIGH : LOW
+    );
+
+    digitalWrite(
+        LED2,
+        b ? HIGH : LOW
+    );
+
+    digitalWrite(
+        LED3,
+        c ? HIGH : LOW
+    );
 }
 
 // =====================================
@@ -623,13 +1132,17 @@ void ledTask(void *parameter) {
 
     while (true) {
 
-        if (xQueueReceive(
-            resultQueue,
-            &result,
-            pdMS_TO_TICKS(20)
-        ) == pdTRUE) {
+        if (
+            xQueueReceive(
+                resultQueue,
+                &result,
+                pdMS_TO_TICKS(20)
+            ) == pdTRUE
+        ) {
 
-            if (gesture != result.gesture) {
+            if (
+                gesture != result.gesture
+            ) {
 
                 blink = true;
                 lastBlink = millis();
@@ -638,13 +1151,15 @@ void ledTask(void *parameter) {
             gesture = result.gesture;
 
             lastResult = millis();
+
             receivedResult = true;
         }
 
-        // Turn off LEDs if AI data stops
-
-        if (receivedResult &&
-            millis() - lastResult > RESULT_TIMEOUT_MS) {
+        if (
+            receivedResult &&
+            millis() - lastResult >
+            RESULT_TIMEOUT_MS
+        ) {
 
             gesture = 0;
         }
@@ -653,34 +1168,69 @@ void ledTask(void *parameter) {
 
             case 0:
 
-                setLEDs(false, false, false);
+                // Idle
+                setLEDs(
+                    false,
+                    false,
+                    false
+                );
+
                 break;
 
             case 1:
 
-                setLEDs(true, false, false);
+                // Vertical
+                setLEDs(
+                    true,
+                    false,
+                    false
+                );
+
                 break;
 
             case 2:
 
-                setLEDs(false, true, false);
+                // Horizontal
+                setLEDs(
+                    false,
+                    true,
+                    false
+                );
+
                 break;
 
             case 3:
 
-                setLEDs(false, false, true);
+                // Circle
+                setLEDs(
+                    false,
+                    false,
+                    true
+                );
+
                 break;
 
             case 4:
             default:
 
-                if (millis() - lastBlink >= 200) {
+                // Unknown
+
+                if (
+                    millis() - lastBlink
+                    >= 200
+                ) {
 
                     lastBlink = millis();
+
                     blink = !blink;
                 }
 
-                setLEDs(blink, blink, blink);
+                setLEDs(
+                    blink,
+                    blink,
+                    blink
+                );
+
                 break;
         }
     }
@@ -689,14 +1239,15 @@ void ledTask(void *parameter) {
 // =====================================
 // Task 4: Performance Monitor
 // Priority 1
-// Report every 10 seconds
 // =====================================
 
 void monitorTask(void *parameter) {
 
-    TickType_t lastWake = xTaskGetTickCount();
+    TickType_t lastWake =
+        xTaskGetTickCount();
 
-    uint32_t previousTime = millis();
+    uint32_t previousTime =
+        millis();
 
     uint32_t previousSamples = 0;
     uint32_t previousAI = 0;
@@ -719,20 +1270,27 @@ void monitorTask(void *parameter) {
         uint32_t now = millis();
 
         float elapsed =
-            (now - previousTime) / 1000.0f;
+            (now - previousTime) /
+            1000.0f;
 
         float sampleRate = 0;
         float aiRate = 0;
 
         if (elapsed > 0) {
 
-            sampleRate =
-                (snapshot.sensorSamples -
-                 previousSamples) / elapsed;
+            sampleRate = (
 
-            aiRate =
-                (snapshot.aiCount -
-                 previousAI) / elapsed;
+                snapshot.sensorSamples -
+                previousSamples
+
+            ) / elapsed;
+
+            aiRate = (
+
+                snapshot.aiCount -
+                previousAI
+
+            ) / elapsed;
         }
 
         previousTime = now;
@@ -752,38 +1310,63 @@ void monitorTask(void *parameter) {
         if (snapshot.sensorSamples > 0) {
 
             dropRate =
+
                 100.0f *
+
                 snapshot.droppedSamples /
+
                 snapshot.sensorSamples;
         }
 
         if (snapshot.aiCount > 0) {
 
             avgFeature =
-                (double)snapshot.featureTotal /
+
+                (double)
+                    snapshot.featureTotal /
+
                 snapshot.aiCount;
 
             avgInference =
-                (double)snapshot.inferenceTotal /
+
+                (double)
+                    snapshot.inferenceTotal /
+
                 snapshot.aiCount;
 
             lowConfRate =
+
                 100.0f *
+
                 snapshot.lowConfidence /
+
                 snapshot.aiCount;
         }
 
         uint32_t featureMin =
+
             snapshot.aiCount > 0 ?
+
             snapshot.featureMin : 0;
 
         uint32_t inferenceMin =
+
             snapshot.aiCount > 0 ?
+
             snapshot.inferenceMin : 0;
 
-        // Build one complete report
+        unsigned long buttonHWM =
 
-        char report[1800];
+            buttonHandle != nullptr ?
+
+            (unsigned long)
+                uxTaskGetStackHighWaterMark(
+                    buttonHandle
+                )
+
+            : 0;
+
+        char report[2400];
 
         snprintf(
             report,
@@ -791,10 +1374,11 @@ void monitorTask(void *parameter) {
 
             "\n"
             "========================================\n"
-            " V0.7 RTOS + EDGE AI PERFORMANCE\n"
+            " V0.9.0 MOTION BEAT PERFORMANCE\n"
             "========================================\n"
 
             "[Sensor Performance]\n"
+
             "Uptime          : %lu s\n"
             "Sample rate     : %.2f Hz\n"
             "Read attempts   : %lu\n"
@@ -805,6 +1389,7 @@ void monitorTask(void *parameter) {
             "Timing errors   : %lu\n"
 
             "\n[AI Performance]\n"
+
             "AI update rate  : %.2f Hz\n"
             "Predictions     : %lu\n"
             "Low confidence  : %.2f%%\n"
@@ -817,79 +1402,233 @@ void monitorTask(void *parameter) {
             "Compute avg     : %.2f ms\n"
 
             "\n[Memory Performance]\n"
+
             "Free heap       : %lu bytes\n"
             "Min free heap   : %lu bytes\n"
             "Sensor stack HWM: %lu\n"
             "AI stack HWM    : %lu\n"
             "LED stack HWM   : %lu\n"
             "Monitor HWM     : %lu\n"
+            "Button HWM      : %lu\n"
 
             "\n[Gesture Distribution]\n"
+
             "Idle            : %lu\n"
             "Vertical        : %lu\n"
             "Horizontal      : %lu\n"
             "Circle          : %lu\n"
             "Unknown         : %lu\n"
+
+            "\n[Motion Beat Events]\n"
+
+            "Motion starts   : %lu\n"
+            "Motion ends     : %lu\n"
+            "Motion cancels  : %lu\n"
+            "Button presses  : %lu\n"
+
             "========================================\n\n",
 
-            (unsigned long)(now / 1000),
+            (unsigned long)
+                (now / 1000),
 
             sampleRate,
 
-            (unsigned long)snapshot.sensorAttempts,
-            (unsigned long)snapshot.sensorSamples,
-            (unsigned long)snapshot.invalidSamples,
-            (unsigned long)snapshot.droppedSamples,
+            (unsigned long)
+                snapshot.sensorAttempts,
+
+            (unsigned long)
+                snapshot.sensorSamples,
+
+            (unsigned long)
+                snapshot.invalidSamples,
+
+            (unsigned long)
+                snapshot.droppedSamples,
 
             dropRate,
 
-            (unsigned long)snapshot.timingErrors,
+            (unsigned long)
+                snapshot.timingErrors,
 
             aiRate,
 
-            (unsigned long)snapshot.aiCount,
+            (unsigned long)
+                snapshot.aiCount,
 
             lowConfRate,
 
             avgFeature,
 
-            (unsigned long)featureMin,
-            (unsigned long)snapshot.featureMax,
+            (unsigned long)
+                featureMin,
+
+            (unsigned long)
+                snapshot.featureMax,
 
             avgInference,
 
-            (unsigned long)inferenceMin,
-            (unsigned long)snapshot.inferenceMax,
+            (unsigned long)
+                inferenceMin,
 
-            (avgFeature + avgInference) / 1000.0,
+            (unsigned long)
+                snapshot.inferenceMax,
 
-            (unsigned long)ESP.getFreeHeap(),
-            (unsigned long)ESP.getMinFreeHeap(),
+            (avgFeature + avgInference) /
+                1000.0,
 
-            (unsigned long)uxTaskGetStackHighWaterMark(
-                sensorHandle
-            ),
+            (unsigned long)
+                ESP.getFreeHeap(),
 
-            (unsigned long)uxTaskGetStackHighWaterMark(
-                aiHandle
-            ),
+            (unsigned long)
+                ESP.getMinFreeHeap(),
 
-            (unsigned long)uxTaskGetStackHighWaterMark(
-                ledHandle
-            ),
+            (unsigned long)
+                uxTaskGetStackHighWaterMark(
+                    sensorHandle
+                ),
 
-            (unsigned long)uxTaskGetStackHighWaterMark(
-                nullptr
-            ),
+            (unsigned long)
+                uxTaskGetStackHighWaterMark(
+                    aiHandle
+                ),
 
-            (unsigned long)snapshot.gestureCount[0],
-            (unsigned long)snapshot.gestureCount[1],
-            (unsigned long)snapshot.gestureCount[2],
-            (unsigned long)snapshot.gestureCount[3],
-            (unsigned long)snapshot.gestureCount[4]
+            (unsigned long)
+                uxTaskGetStackHighWaterMark(
+                    ledHandle
+                ),
+
+            (unsigned long)
+                uxTaskGetStackHighWaterMark(
+                    nullptr
+                ),
+
+            buttonHWM,
+
+            (unsigned long)
+                snapshot.gestureCount[0],
+
+            (unsigned long)
+                snapshot.gestureCount[1],
+
+            (unsigned long)
+                snapshot.gestureCount[2],
+
+            (unsigned long)
+                snapshot.gestureCount[3],
+
+            (unsigned long)
+                snapshot.gestureCount[4],
+
+            (unsigned long)
+                snapshot.motionStarts,
+
+            (unsigned long)
+                snapshot.motionEnds,
+
+            (unsigned long)
+                snapshot.motionCancels,
+
+            (unsigned long)
+                snapshot.buttonPresses
         );
 
-        Serial.print(report);
+        serialPrintSafe(report);
+    }
+}
+
+// =====================================
+// Task 5: Physical Button Task
+// Priority 2
+// Non-blocking debounce
+// =====================================
+
+void buttonTask(void *parameter) {
+
+    TickType_t lastWake =
+        xTaskGetTickCount();
+
+    int lastRawState =
+        digitalRead(BUTTON_PIN);
+
+    int stableState =
+        lastRawState;
+
+    uint32_t lastChangeTime =
+        millis();
+
+    uint32_t buttonEventId = 0;
+
+    char message[160];
+
+    while (true) {
+
+        uint32_t now = millis();
+
+        int rawState =
+            digitalRead(BUTTON_PIN);
+
+        // Detect electrical state change
+
+        if (rawState != lastRawState) {
+
+            lastRawState = rawState;
+
+            lastChangeTime = now;
+        }
+
+        // Debounce
+
+        if (
+            rawState != stableState &&
+
+            now - lastChangeTime >=
+                BUTTON_DEBOUNCE_MS
+        ) {
+
+            stableState = rawState;
+
+            // Trigger only when pressed
+            // HIGH -> LOW
+
+            if (stableState == LOW) {
+
+                buttonEventId++;
+
+                portENTER_CRITICAL(
+                    &statsMux
+                );
+
+                stats.buttonPresses++;
+
+                portEXIT_CRITICAL(
+                    &statsMux
+                );
+
+                snprintf(
+                    message,
+                    sizeof(message),
+
+                    "BUTTON,PAUSE_TOGGLE,"
+                    "%lu,%lu\n",
+
+                    (unsigned long)
+                        buttonEventId,
+
+                    (unsigned long)
+                        now
+                );
+
+                serialPrintSafe(message);
+            }
+        }
+
+        vTaskDelayUntil(
+            &lastWake,
+
+            pdMS_TO_TICKS(
+                BUTTON_SAMPLE_MS
+            )
+        );
     }
 }
 
@@ -907,23 +1646,64 @@ void setup() {
     pinMode(LED2, OUTPUT);
     pinMode(LED3, OUTPUT);
 
-    setLEDs(false, false, false);
+    pinMode(
+        BUTTON_PIN,
+        INPUT_PULLUP
+    );
+
+    setLEDs(
+        false,
+        false,
+        false
+    );
 
     Serial.println();
-    Serial.println("================================");
-    Serial.println("V0.7 FreeRTOS + Edge AI");
-    Serial.println("Performance & Stability Mode");
-    Serial.println("================================");
 
-    Wire.begin(SDA_PIN, SCL_PIN);
+    Serial.println(
+        "================================"
+    );
+
+    Serial.println(
+        "V0.9.0 Motion Beat"
+    );
+
+    Serial.println(
+        "FreeRTOS + Edge AI"
+    );
+
+    Serial.println(
+        "Motion Detection & Button"
+    );
+
+    Serial.println(
+        "================================"
+    );
+
+    // ---------------------------------
+    // Initialize MPU6050
+    // ---------------------------------
+
+    Wire.begin(
+        SDA_PIN,
+        SCL_PIN
+    );
+
     Wire.setClock(400000);
 
-    if (!mpu.begin(0x68, &Wire) &&
-        !mpu.begin(0x69, &Wire)) {
+    if (
+        !mpu.begin(0x68, &Wire) &&
+        !mpu.begin(0x69, &Wire)
+    ) {
 
-        Serial.println("MPU6050 FAILED");
+        Serial.println(
+            "MPU6050 FAILED"
+        );
 
-        setLEDs(true, true, true);
+        setLEDs(
+            true,
+            true,
+            true
+        );
 
         return;
     }
@@ -957,16 +1737,53 @@ void setup() {
         AI_NODES
     );
 
-    Serial.println("Sample Rate: 50 Hz");
-    Serial.println("Window: 100 samples");
-    Serial.println("Stride: 10 samples");
-    Serial.println("AI Update: 200 ms");
-    Serial.println("Window Overlap: 90%");
-    Serial.println("Confidence Threshold: 50%");
-    Serial.println("Stable Count: 2");
-    Serial.println("Performance Report: 10 s");
+    Serial.println(
+        "Sample Rate: 50 Hz"
+    );
 
-    // Create queues
+    Serial.println(
+        "Window: 100 samples"
+    );
+
+    Serial.println(
+        "Stride: 10 samples"
+    );
+
+    Serial.println(
+        "AI Update: 200 ms"
+    );
+
+    Serial.println(
+        "Window Overlap: 90%"
+    );
+
+    Serial.println(
+        "Confidence Threshold: 50%"
+    );
+
+    Serial.println(
+        "Stable Count: 2"
+    );
+
+    Serial.println(
+        "Performance Report: 10 s"
+    );
+
+    Serial.println(
+        "Motion Detection: ENABLED"
+    );
+
+    Serial.println(
+        "Physical Button: GPIO32"
+    );
+
+    Serial.println(
+        "Button Debounce: 30 ms"
+    );
+
+    // ---------------------------------
+    // Create FreeRTOS queues and mutex
+    // ---------------------------------
 
     sensorQueue = xQueueCreate(
         64,
@@ -978,92 +1795,195 @@ void setup() {
         sizeof(AIResult)
     );
 
-    if (sensorQueue == nullptr ||
-        resultQueue == nullptr) {
+    serialMutex =
+        xSemaphoreCreateMutex();
 
-        Serial.println("Queue creation FAILED");
+    if (
+        sensorQueue == nullptr ||
+        resultQueue == nullptr ||
+        serialMutex == nullptr
+    ) {
 
-        setLEDs(true, true, true);
+        Serial.println(
+            "RTOS resource creation FAILED"
+        );
+
+        setLEDs(
+            true,
+            true,
+            true
+        );
 
         return;
     }
 
+    // ---------------------------------
     // Create LED Task
+    // ---------------------------------
 
     BaseType_t ledOK = xTaskCreate(
+
         ledTask,
+
         "LED",
+
         2048,
+
         nullptr,
+
         1,
+
         &ledHandle
     );
 
+    // ---------------------------------
     // Create Edge AI Task
+    // ---------------------------------
 
     BaseType_t aiOK = xTaskCreate(
+
         aiTask,
+
         "EdgeAI",
+
         8192,
+
         nullptr,
+
         2,
+
         &aiHandle
     );
 
+    // ---------------------------------
     // Create Sensor Task
+    // ---------------------------------
 
     BaseType_t sensorOK = xTaskCreate(
+
         sensorTask,
+
         "Sensor",
+
         4096,
+
         nullptr,
+
         3,
+
         &sensorHandle
     );
 
-    if (sensorOK != pdPASS ||
+    if (
+        sensorOK != pdPASS ||
         aiOK != pdPASS ||
-        ledOK != pdPASS) {
+        ledOK != pdPASS
+    ) {
 
-        Serial.println("Task creation FAILED");
+        serialPrintSafe(
+            "Core task creation FAILED\n"
+        );
 
-        if (sensorHandle != nullptr)
+        if (sensorHandle != nullptr) {
+
             vTaskDelete(sensorHandle);
+        }
 
-        if (aiHandle != nullptr)
+        if (aiHandle != nullptr) {
+
             vTaskDelete(aiHandle);
+        }
 
-        if (ledHandle != nullptr)
+        if (ledHandle != nullptr) {
+
             vTaskDelete(ledHandle);
+        }
 
-        setLEDs(true, true, true);
+        setLEDs(
+            true,
+            true,
+            true
+        );
 
         return;
     }
 
-    // Create Performance Monitor Task
+    // ---------------------------------
+    // Create Button Task
+    // ---------------------------------
 
-    BaseType_t monitorOK = xTaskCreate(
-        monitorTask,
-        "Monitor",
-        6144,
+    BaseType_t buttonOK = xTaskCreate(
+
+        buttonTask,
+
+        "Button",
+
+        3072,
+
         nullptr,
-        1,
-        &monitorHandle
+
+        2,
+
+        &buttonHandle
     );
 
-    if (monitorOK != pdPASS) {
+    if (buttonOK == pdPASS) {
 
-        Serial.println("Monitor creation FAILED");
-        Serial.println("AI remains active");
+        serialPrintSafe(
+            "Button Task OK (GPIO32)\n"
+        );
 
     } else {
 
-        Serial.println("Performance Monitor OK");
+        serialPrintSafe(
+            "Button Task FAILED\n"
+        );
     }
 
-    Serial.println("Edge AI Ready!");
-    Serial.println("================================");
+    // ---------------------------------
+    // Create Monitor Task
+    // ---------------------------------
+
+    BaseType_t monitorOK = xTaskCreate(
+
+        monitorTask,
+
+        "Monitor",
+
+        6144,
+
+        nullptr,
+
+        1,
+
+        &monitorHandle
+    );
+
+    if (monitorOK == pdPASS) {
+
+        serialPrintSafe(
+            "Performance Monitor OK\n"
+        );
+
+    } else {
+
+        serialPrintSafe(
+            "Monitor creation FAILED\n"
+            "AI remains active\n"
+        );
+    }
+
+    serialPrintSafe(
+        "Edge AI Ready!\n"
+    );
+
+    serialPrintSafe(
+        "SYSTEM,READY,V0.9.0\n"
+    );
+
+    serialPrintSafe(
+        "================================\n"
+    );
 }
 
 // =====================================
@@ -1072,5 +1992,7 @@ void setup() {
 
 void loop() {
 
-    vTaskDelay(pdMS_TO_TICKS(1000));
+    vTaskDelay(
+        pdMS_TO_TICKS(1000)
+    );
 }
