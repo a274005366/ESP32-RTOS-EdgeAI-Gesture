@@ -1,0 +1,1 @@
+host_time,label,uptime_ms,core_mode,priority_mode,button_mode,sample_hz,ai_hz,feature_avg_us,inference_avg_us,queue_drops,timing_errors,queue_depth,queue_peak,mutex_avg_us,mutex_max_us,semaphore_wakes,button_polls,button_presses,free_heap,jitter_max_us

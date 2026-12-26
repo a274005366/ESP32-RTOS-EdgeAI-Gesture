@@ -1,0 +1,42 @@
+============================================================
+COUNTDOWN BENCHMARK SUMMARY
+============================================================
+
+Mode: idle
+Total trials: 10
+Successful starts: 10
+Passed trials: 10
+Total resets: 0
+Pass rate: 100.00%
+Mean duration: 3000.515 ms
+Minimum duration: 2999.273 ms
+Maximum duration: 3001.697 ms
+Standard deviation: 0.715 ms
+Mean absolute error: 0.679 ms
+Maximum absolute error: 1.697 ms
+
+Mode: reset
+Total trials: 5
+Successful starts: 5
+Passed trials: 5
+Total resets: 12
+Pass rate: 100.00%
+Mean duration: 3000.276 ms
+Minimum duration: 2998.588 ms
+Maximum duration: 3002.444 ms
+Standard deviation: 1.261 ms
+Mean absolute error: 0.955 ms
+Maximum absolute error: 2.444 ms
+
+Mode: all
+Total trials: 15
+Successful starts: 15
+Passed trials: 15
+Total resets: 12
+Pass rate: 100.00%
+Mean duration: 3000.436 ms
+Minimum duration: 2998.588 ms
+Maximum duration: 3002.444 ms
+Standard deviation: 0.940 ms
+Mean absolute error: 0.771 ms
+Maximum absolute error: 2.444 ms

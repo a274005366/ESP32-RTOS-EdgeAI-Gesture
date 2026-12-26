@@ -1,0 +1,81 @@
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 150 us
+LIVE,159,17758,17760,Idle,Idle,1.000000
+PRED,159,17758,17760,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 154 us
+LIVE,160,17858,17860,Idle,Idle,1.000000
+PRED,160,17858,17860,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 151 us
+LIVE,161,17958,17960,Idle,Idle,1.000000
+PRED,161,17958,17960,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 154 us
+LIVE,162,18058,18060,Idle,Idle,1.000000
+PRED,162,18058,18060,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 151 us
+LIVE,163,18158,18160,Idle,Idle,1.000000
+PRED,163,18158,18160,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,164,18258,18260,Idle,Idle,1.000000
+PRED,164,18258,18260,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 151 us
+LIVE,165,18358,18360,Idle,Idle,1.000000
+PRED,165,18358,18360,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,166,18458,18460,Idle,Idle,1.000000
+PRED,166,18458,18460,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 151 us
+LIVE,167,18558,18560,Idle,Idle,1.000000
+PRED,167,18558,18560,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,168,18658,18660,Idle,Idle,1.000000
+PRED,168,18658,18660,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 151 us
+LIVE,169,18758,18760,Idle,Idle,1.000000
+PRED,169,18758,18760,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,170,18858,18860,Idle,Idle,1.000000
+PRED,170,18858,18860,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 151 us
+LIVE,171,18958,18960,Idle,Idle,1.000000
+PRED,171,18958,18960,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,172,19058,19060,Idle,Idle,1.000000
+PRED,172,19058,19060,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 151 us
+LIVE,173,19158,19160,Idle,Idle,1.000000
+PRED,173,19158,19160,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,174,19258,19260,Idle,Idle,1.000000
+PRED,174,19258,19260,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 150 us
+LIVE,175,19358,19360,Idle,Idle,1.000000
+PRED,175,19358,19360,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,176,19458,19460,Idle,Idle,1.000000
+PRED,176,19458,19460,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 151 us
+LIVE,177,19558,19560,Idle,Idle,1.000000
+PRED,177,19558,19560,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2215 us | AI: 155 us
+LIVE,178,19658,19660,Idle,Idle,1.000000
+PRED,178,19658,19660,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 151 us
+LIVE,179,19758,19760,Idle,Idle,1.000000
+PRED,179,19758,19760,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2215 us | AI: 155 us
+LIVE,180,19858,19860,Idle,Idle,1.000000
+PRED,180,19858,19860,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2207 us | AI: 151 us
+LIVE,181,19958,19960,Idle,Idle,1.000000
+PRED,181,19958,19960,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2202 us | AI: 155 us
+LIVE,182,20058,20060,Idle,Idle,1.000000
+PRED,182,20058,20060,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2214 us | AI: 151 us
+LIVE,183,20158,20160,Idle,Idle,1.000000
+PRED,183,20158,20160,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2217 us | AI: 154 us
+LIVE,184,20258,20260,Idle,Idle,1.000000
+PRED,184,20258,20260,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 150 us
+LIVE,185,20358,20360,Idle,Idle,1.000000
+PRED,185,20358,20360,Idle,Idle,1.000,0

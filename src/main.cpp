@@ -52,7 +52,7 @@ using namespace FastAI;
 // FreeRTOS experiment configuration
 
 #define RTOS_CORE_MODE 2
-#define RTOS_PRIORITY_MODE 0
+#define RTOS_PRIORITY_MODE 1
 #define RTOS_BUTTON_MODE 1
 
 constexpr BaseType_t IO_CORE =
