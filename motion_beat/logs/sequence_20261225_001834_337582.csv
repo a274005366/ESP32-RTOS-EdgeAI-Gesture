@@ -1,0 +1,4 @@
+﻿song_ms,gesture,expected,result,latency_ms,confidence,note_index,score,combo,accuracy
+2829,Vertical,Vertical,CORRECT,886,0.825,1,1000,1,100.0
+17232,Vertical,Horizontal,WRONG,2046,0.833,1,1000,0,50.0
+33531,Vertical,Horizontal,WRONG,4166,0.896,1,1000,0,33.33

@@ -1,0 +1,4 @@
+host_time,label,uptime_ms,core_mode,priority_mode,button_mode,sample_hz,ai_hz,feature_avg_us,inference_avg_us,queue_drops,timing_errors,queue_depth,queue_peak,mutex_avg_us,mutex_max_us,semaphore_wakes,button_polls,button_presses,free_heap,jitter_max_us
+2026-12-25T02:09:20.897324,semaphore_fixed,21419.0,2.0,0.0,1.0,50.0,10.0,2226.118,146.892,0.0,0.0,0.0,4.0,191.594,73010.0,0.0,0.0,0.0,316624.0,1453.0
+2026-12-25T02:09:30.896965,semaphore_fixed,31419.0,2.0,0.0,1.0,50.0,10.0,2226.071,146.407,0.0,0.0,0.0,4.0,230.478,73010.0,0.0,0.0,0.0,316624.0,1453.0
+2026-12-25T02:09:40.896856,semaphore_fixed,41419.0,2.0,0.0,1.0,50.0,10.0,2226.6,154.818,0.0,0.0,0.0,4.0,249.706,73010.0,11.0,0.0,11.0,316624.0,1453.0

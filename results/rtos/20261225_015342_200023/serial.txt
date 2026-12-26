@@ -1,0 +1,1105 @@
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2234 us | AI: 155 us
+LIVE,5159,517779,517781,Idle,Idle,1.000000
+PRED,5159,517779,517781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5160,517879,517881,Idle,Idle,1.000000
+PRED,5160,517879,517881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 154 us
+LIVE,5161,517979,517981,Idle,Idle,1.000000
+PRED,5161,517979,517981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5162,518079,518081,Idle,Idle,1.000000
+PRED,5162,518079,518081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,5163,518179,518181,Idle,Idle,1.000000
+PRED,5163,518179,518181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5164,518279,518281,Idle,Idle,1.000000
+PRED,5164,518279,518281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5165,518379,518381,Idle,Idle,1.000000
+PRED,5165,518379,518381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5166,518479,518481,Idle,Idle,1.000000
+PRED,5166,518479,518481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5167,518579,518581,Idle,Idle,1.000000
+PRED,5167,518579,518581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5168,518679,518681,Idle,Idle,1.000000
+PRED,5168,518679,518681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5169,518779,518781,Idle,Idle,1.000000
+PRED,5169,518779,518781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5170,518879,518881,Idle,Idle,1.000000
+PRED,5170,518879,518881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5171,518979,518981,Idle,Idle,1.000000
+PRED,5171,518979,518981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5172,519079,519081,Idle,Idle,1.000000
+PRED,5172,519079,519081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5173,519179,519181,Idle,Idle,1.000000
+PRED,5173,519179,519181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5174,519279,519281,Idle,Idle,1.000000
+PRED,5174,519279,519281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5175,519379,519381,Idle,Idle,1.000000
+PRED,5175,519379,519381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5176,519479,519481,Idle,Idle,1.000000
+PRED,5176,519479,519481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5177,519579,519581,Idle,Idle,1.000000
+PRED,5177,519579,519581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5178,519679,519681,Idle,Idle,1.000000
+PRED,5178,519679,519681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 154 us
+LIVE,5179,519779,519781,Idle,Idle,1.000000
+PRED,5179,519779,519781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5180,519879,519881,Idle,Idle,1.000000
+PRED,5180,519879,519881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5181,519979,519981,Idle,Idle,1.000000
+PRED,5181,519979,519981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5182,520079,520081,Idle,Idle,1.000000
+PRED,5182,520079,520081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2213 us | AI: 155 us
+LIVE,5183,520179,520181,Idle,Idle,1.000000
+PRED,5183,520179,520181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5184,520279,520281,Idle,Idle,1.000000
+PRED,5184,520279,520281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5185,520379,520381,Idle,Idle,1.000000
+PRED,5185,520379,520381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5186,520479,520481,Idle,Idle,1.000000
+PRED,5186,520479,520481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5187,520579,520581,Idle,Idle,1.000000
+PRED,5187,520579,520581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5188,520679,520681,Idle,Idle,1.000000
+PRED,5188,520679,520681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,5189,520779,520781,Idle,Idle,1.000000
+PRED,5189,520779,520781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5190,520879,520881,Idle,Idle,1.000000
+PRED,5190,520879,520881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5191,520979,520981,Idle,Idle,1.000000
+PRED,5191,520979,520981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2194 us | AI: 154 us
+LIVE,5192,521079,521081,Idle,Idle,1.000000
+PRED,5192,521079,521081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5193,521179,521181,Idle,Idle,1.000000
+PRED,5193,521179,521181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5194,521279,521281,Idle,Idle,1.000000
+PRED,5194,521279,521281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5195,521379,521381,Idle,Idle,1.000000
+PRED,5195,521379,521381,Idle,Idle,1.000,0
+========================================
+[V0.12.0 FREERTOS ADVANCED]
+========================================
+[RTOS Configuration]
+Core mode       : 2
+Priority mode   : 0
+Button mode     : 1
+Sensor priority : 3
+AI priority     : 2
+[Sensor Performance]
+Uptime          : 521 s
+Sample rate     : 50.00 Hz
+Read attempts   : 26002
+Valid samples   : 26002
+Invalid samples : 0
+Timing errors   : 0
+Jitter avg      : 0.60 us
+Jitter max      : 1533 us
+[Queue Performance]
+Queue capacity  : 64
+Queue depth     : 0
+Queue peak      : 4
+Queue drops     : 0
+Queue drop rate : 0.000%
+[AI Performance]
+Window samples  : 30
+Window duration : 600 ms
+AI update rate  : 10.00 Hz
+Predictions     : 5195
+Low confidence  : 1.00%
+Raw Unknown     : 1.02%
+Output Unknown  : 1.73%
+Feature avg     : 2225.45 us
+Feature min     : 2194 us
+Feature max     : 2481 us
+Inference avg   : 178.11 us
+Inference min   : 150 us
+Inference max   : 1142 us
+Compute avg     : 2.40 ms
+[Mutex Performance]
+Mutex calls     : 15751
+Mutex wait avg  : 302.54 us
+Mutex wait max  : 72393 us
+[Semaphore Performance]
+Semaphore wakes : 1
+Button polls    : 0
+Button presses  : 0
+[Memory Performance]
+Free heap       : 316636 bytes
+Min free heap   : 311056 bytes
+Sensor stack HWM: 2488
+AI stack HWM    : 6060
+LED stack HWM   : 704
+Monitor HWM     : 552
+Button HWM      : 1344
+[Gesture Distribution]
+Idle            : 4774
+Vertical        : 67
+Horizontal      : 180
+Circle          : 84
+Unknown         : 90
+[Motion Beat]
+Continuous AI   : ENABLED
+Motion lock     : DISABLED
+FSM rearm       : DISABLED
+========================================
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2231 us | AI: 155 us
+RTOS,521419,2,0,1,50.000,10.000,2225.453,178.105,0,0,0,4,302.538,72393,1,0,0,316636,1533
+LIVE,5196,521479,521481,Idle,Idle,1.000000
+JITTER,521419,0.600,1533
+PRED,5196,521479,521481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5197,521579,521581,Idle,Idle,1.000000
+PRED,5197,521579,521581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,5198,521679,521681,Idle,Idle,1.000000
+PRED,5198,521679,521681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2231 us | AI: 154 us
+LIVE,5199,521779,521781,Idle,Idle,1.000000
+PRED,5199,521779,521781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5200,521879,521881,Idle,Idle,1.000000
+PRED,5200,521879,521881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5201,521979,521981,Idle,Idle,1.000000
+PRED,5201,521979,521981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5202,522079,522081,Idle,Idle,1.000000
+PRED,5202,522079,522081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5203,522179,522181,Idle,Idle,1.000000
+PRED,5203,522179,522181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 154 us
+LIVE,5204,522279,522281,Idle,Idle,1.000000
+PRED,5204,522279,522281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 154 us
+LIVE,5205,522379,522381,Idle,Idle,1.000000
+PRED,5205,522379,522381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 155 us
+LIVE,5206,522479,522481,Idle,Idle,1.000000
+PRED,5206,522479,522481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5207,522579,522581,Idle,Idle,1.000000
+PRED,5207,522579,522581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2220 us | AI: 156 us
+LIVE,5208,522679,522681,Idle,Idle,0.962500
+PRED,5208,522679,522681,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2223 us | AI: 180 us
+LIVE,5209,522779,522781,Idle,Idle,0.962500
+PRED,5209,522779,522781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2233 us | AI: 171 us
+LIVE,5210,522879,522881,Idle,Idle,0.962500
+PRED,5210,522879,522881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2225 us | AI: 192 us
+LIVE,5211,522979,522981,Idle,Idle,0.912500
+PRED,5211,522979,522981,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2228 us | AI: 188 us
+LIVE,5212,523079,523081,Idle,Idle,0.912500
+PRED,5212,523079,523081,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2226 us | AI: 196 us
+LIVE,5213,523179,523181,Idle,Idle,0.912500
+PRED,5213,523179,523181,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2227 us | AI: 189 us
+LIVE,5214,523279,523281,Idle,Idle,0.912500
+PRED,5214,523279,523281,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2224 us | AI: 197 us
+LIVE,5215,523379,523381,Idle,Idle,0.912500
+PRED,5215,523379,523381,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2234 us | AI: 174 us
+LIVE,5216,523479,523481,Idle,Idle,1.000000
+PRED,5216,523479,523481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2219 us | AI: 156 us
+LIVE,5217,523579,523581,Idle,Idle,0.962500
+PRED,5217,523579,523581,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2228 us | AI: 179 us
+LIVE,5218,523679,523681,Idle,Idle,0.962500
+PRED,5218,523679,523681,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2237 us | AI: 172 us
+LIVE,5219,523779,523781,Idle,Idle,0.962500
+PRED,5219,523779,523781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2220 us | AI: 179 us
+LIVE,5220,523879,523881,Idle,Idle,0.962500
+PRED,5220,523879,523881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2229 us | AI: 171 us
+LIVE,5221,523979,523981,Idle,Idle,0.962500
+PRED,5221,523979,523981,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2220 us | AI: 179 us
+LIVE,5222,524079,524081,Idle,Idle,0.962500
+PRED,5222,524079,524081,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2239 us | AI: 172 us
+LIVE,5223,524179,524181,Idle,Idle,0.962500
+PRED,5223,524179,524181,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2223 us | AI: 179 us
+LIVE,5224,524279,524281,Idle,Idle,0.962500
+PRED,5224,524279,524281,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2227 us | AI: 172 us
+LIVE,5225,524379,524381,Idle,Idle,0.962500
+PRED,5225,524379,524381,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2235 us | AI: 178 us
+LIVE,5226,524479,524481,Idle,Idle,1.000000
+PRED,5226,524479,524481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2236 us | AI: 155 us
+LIVE,5227,524579,524581,Idle,Idle,1.000000
+PRED,5227,524579,524581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 154 us
+LIVE,5228,524679,524681,Idle,Idle,1.000000
+PRED,5228,524679,524681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2231 us | AI: 154 us
+LIVE,5229,524779,524781,Idle,Idle,1.000000
+PRED,5229,524779,524781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5230,524879,524881,Idle,Idle,1.000000
+PRED,5230,524879,524881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 155 us
+LIVE,5231,524979,524981,Idle,Idle,1.000000
+PRED,5231,524979,524981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2213 us | AI: 155 us
+LIVE,5232,525079,525081,Idle,Idle,1.000000
+PRED,5232,525079,525081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,5233,525179,525181,Idle,Idle,1.000000
+PRED,5233,525179,525181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5234,525279,525281,Idle,Idle,1.000000
+PRED,5234,525279,525281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5235,525379,525381,Idle,Idle,1.000000
+PRED,5235,525379,525381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5236,525479,525481,Idle,Idle,1.000000
+PRED,5236,525479,525481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 154 us
+LIVE,5237,525579,525581,Idle,Idle,1.000000
+PRED,5237,525579,525581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2224 us | AI: 156 us
+LIVE,5238,525679,525681,Idle,Idle,0.962500
+PRED,5238,525679,525681,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2220 us | AI: 179 us
+LIVE,5239,525779,525781,Idle,Idle,0.962500
+PRED,5239,525779,525781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2234 us | AI: 171 us
+LIVE,5240,525879,525881,Idle,Idle,0.962500
+PRED,5240,525879,525881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2219 us | AI: 180 us
+LIVE,5241,525979,525981,Idle,Idle,0.962500
+PRED,5241,525979,525981,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2227 us | AI: 172 us
+LIVE,5242,526079,526081,Idle,Idle,0.962500
+PRED,5242,526079,526081,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2213 us | AI: 180 us
+LIVE,5243,526179,526181,Idle,Idle,0.962500
+PRED,5243,526179,526181,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2224 us | AI: 172 us
+LIVE,5244,526279,526281,Idle,Idle,0.962500
+PRED,5244,526279,526281,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 178 us
+LIVE,5245,526379,526381,Idle,Idle,1.000000
+PRED,5245,526379,526381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 154 us
+LIVE,5246,526479,526481,Idle,Idle,1.000000
+PRED,5246,526479,526481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5247,526579,526581,Idle,Idle,1.000000
+PRED,5247,526579,526581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2235 us | AI: 154 us
+LIVE,5248,526679,526681,Idle,Idle,1.000000
+PRED,5248,526679,526681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2235 us | AI: 155 us
+LIVE,5249,526779,526781,Idle,Idle,1.000000
+PRED,5249,526779,526781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2238 us | AI: 154 us
+LIVE,5250,526879,526881,Idle,Idle,1.000000
+PRED,5250,526879,526881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+LIVE,5251,526979,526981,Idle,Idle,1.000000
+PRED,5251,526979,526981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5252,527079,527081,Idle,Idle,1.000000
+PRED,5252,527079,527081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5253,527179,527181,Idle,Idle,1.000000
+PRED,5253,527179,527181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+LIVE,5254,527279,527281,Idle,Idle,1.000000
+PRED,5254,527279,527281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5255,527379,527381,Idle,Idle,1.000000
+PRED,5255,527379,527381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5256,527479,527481,Idle,Idle,1.000000
+PRED,5256,527479,527481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+LIVE,5257,527579,527581,Idle,Idle,1.000000
+PRED,5257,527579,527581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2221 us | AI: 157 us
+LIVE,5258,527679,527681,Idle,Idle,0.912500
+PRED,5258,527679,527681,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2223 us | AI: 181 us
+LIVE,5259,527779,527781,Idle,Idle,0.912500
+PRED,5259,527779,527781,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2225 us | AI: 173 us
+LIVE,5260,527879,527881,Idle,Idle,0.912500
+PRED,5260,527879,527881,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2230 us | AI: 181 us
+LIVE,5261,527979,527981,Idle,Idle,0.912500
+PRED,5261,527979,527981,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2221 us | AI: 173 us
+LIVE,5262,528079,528081,Idle,Idle,0.912500
+PRED,5262,528079,528081,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2214 us | AI: 181 us
+LIVE,5263,528179,528181,Idle,Idle,0.912500
+PRED,5263,528179,528181,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2233 us | AI: 173 us
+LIVE,5264,528279,528281,Idle,Idle,0.912500
+PRED,5264,528279,528281,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2216 us | AI: 181 us
+LIVE,5265,528379,528381,Idle,Idle,0.912500
+PRED,5265,528379,528381,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2215 us | AI: 173 us
+LIVE,5266,528479,528481,Idle,Idle,0.912500
+PRED,5266,528479,528481,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2211 us | AI: 179 us
+LIVE,5267,528579,528581,Idle,Idle,0.962500
+PRED,5267,528579,528581,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2236 us | AI: 171 us
+LIVE,5268,528679,528681,Idle,Idle,0.962500
+PRED,5268,528679,528681,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2226 us | AI: 180 us
+LIVE,5269,528779,528781,Idle,Idle,0.962500
+PRED,5269,528779,528781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2239 us | AI: 171 us
+LIVE,5270,528879,528881,Idle,Idle,0.962500
+PRED,5270,528879,528881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 178 us
+LIVE,5271,528979,528981,Idle,Idle,1.000000
+PRED,5271,528979,528981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5272,529079,529081,Idle,Idle,1.000000
+PRED,5272,529079,529081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5273,529179,529181,Idle,Idle,1.000000
+PRED,5273,529179,529181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5274,529279,529281,Idle,Idle,1.000000
+PRED,5274,529279,529281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5275,529379,529381,Idle,Idle,1.000000
+PRED,5275,529379,529381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,5276,529479,529481,Idle,Idle,1.000000
+PRED,5276,529479,529481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2235 us | AI: 155 us
+LIVE,5277,529579,529581,Idle,Idle,1.000000
+PRED,5277,529579,529581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2237 us | AI: 154 us
+LIVE,5278,529679,529681,Idle,Idle,1.000000
+PRED,5278,529679,529681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5279,529779,529781,Idle,Idle,1.000000
+PRED,5279,529779,529781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2231 us | AI: 155 us
+LIVE,5280,529879,529881,Idle,Idle,1.000000
+PRED,5280,529879,529881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2228 us | AI: 156 us
+LIVE,5281,529979,529981,Idle,Idle,0.962500
+PRED,5281,529979,529981,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2235 us | AI: 180 us
+LIVE,5282,530079,530081,Idle,Idle,0.962500
+PRED,5282,530079,530081,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2231 us | AI: 173 us
+LIVE,5283,530179,530181,Idle,Idle,0.912500
+PRED,5283,530179,530181,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 81.2% | Feature: 2222 us | AI: 202 us
+LIVE,5284,530279,530281,Idle,Idle,0.812500
+PRED,5284,530279,530281,Idle,Idle,0.812,0
+Raw: Idle | Output: Idle | Conf: 81.2% | Feature: 2219 us | AI: 198 us
+LIVE,5285,530379,530381,Idle,Idle,0.812500
+PRED,5285,530379,530381,Idle,Idle,0.812,0
+Raw: Idle | Output: Idle | Conf: 81.2% | Feature: 2210 us | AI: 206 us
+LIVE,5286,530479,530481,Idle,Idle,0.812500
+PRED,5286,530479,530481,Idle,Idle,0.812,0
+Raw: Idle | Output: Idle | Conf: 81.2% | Feature: 2213 us | AI: 198 us
+LIVE,5287,530579,530581,Idle,Idle,0.812500
+PRED,5287,530579,530581,Idle,Idle,0.812,0
+Raw: Idle | Output: Idle | Conf: 81.2% | Feature: 2210 us | AI: 205 us
+LIVE,5288,530679,530681,Idle,Idle,0.812500
+PRED,5288,530679,530681,Idle,Idle,0.812,0
+Raw: Idle | Output: Idle | Conf: 91.2% | Feature: 2215 us | AI: 181 us
+LIVE,5289,530779,530781,Idle,Idle,0.912500
+PRED,5289,530779,530781,Idle,Idle,0.913,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2229 us | AI: 184 us
+LIVE,5290,530879,530881,Idle,Idle,0.962500
+PRED,5290,530879,530881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2238 us | AI: 171 us
+LIVE,5291,530979,530981,Idle,Idle,1.000000
+PRED,5291,530979,530981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5292,531079,531081,Idle,Idle,1.000000
+PRED,5292,531079,531081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5293,531179,531181,Idle,Idle,1.000000
+PRED,5293,531179,531181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5294,531279,531281,Idle,Idle,1.000000
+PRED,5294,531279,531281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5295,531379,531381,Idle,Idle,1.000000
+PRED,5295,531379,531381,Idle,Idle,1.000,0
+========================================
+[V0.12.0 FREERTOS ADVANCED]
+========================================
+[RTOS Configuration]
+Core mode       : 2
+Priority mode   : 0
+Button mode     : 1
+Sensor priority : 3
+AI priority     : 2
+[Sensor Performance]
+Uptime          : 531 s
+Sample rate     : 50.00 Hz
+Read attempts   : 26502
+Valid samples   : 26502
+Invalid samples : 0
+Timing errors   : 0
+Jitter avg      : 0.60 us
+Jitter max      : 1533 us
+[Queue Performance]
+Queue capacity  : 64
+Queue depth     : 0
+Queue peak      : 4
+Queue drops     : 0
+Queue drop rate : 0.000%
+[AI Performance]
+Window samples  : 30
+Window duration : 600 ms
+AI update rate  : 10.00 Hz
+Predictions     : 5295
+Low confidence  : 0.98%
+Raw Unknown     : 1.00%
+Output Unknown  : 1.70%
+Feature avg     : 2225.47 us
+Feature min     : 2194 us
+Feature max     : 2481 us
+Inference avg   : 177.89 us
+Inference min   : 150 us
+Inference max   : 1142 us
+Compute avg     : 2.40 ms
+[Mutex Performance]
+Mutex calls     : 16054
+Mutex wait avg  : 302.63 us
+Mutex wait max  : 72393 us
+[Semaphore Performance]
+Semaphore wakes : 1
+Button polls    : 0
+Button presses  : 0
+[Memory Performance]
+Free heap       : 316636 bytes
+Min free heap   : 311056 bytes
+Sensor stack HWM: 2488
+AI stack HWM    : 6060
+LED stack HWM   : 704
+Monitor HWM     : 552
+Button HWM      : 1344
+[Gesture Distribution]
+Idle            : 4874
+Vertical        : 67
+Horizontal      : 180
+Circle          : 84
+Unknown         : 90
+[Motion Beat]
+Continuous AI   : ENABLED
+Motion lock     : DISABLED
+FSM rearm       : DISABLED
+========================================
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+RTOS,531419,2,0,1,50.000,10.000,2225.474,177.895,0,0,0,4,302.625,72393,1,0,0,316636,1533
+LIVE,5296,531479,531481,Idle,Idle,1.000000
+JITTER,531419,0.599,1533
+PRED,5296,531479,531481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5297,531579,531581,Idle,Idle,1.000000
+PRED,5297,531579,531581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5298,531679,531681,Idle,Idle,1.000000
+PRED,5298,531679,531681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 154 us
+LIVE,5299,531779,531781,Idle,Idle,1.000000
+PRED,5299,531779,531781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2211 us | AI: 154 us
+LIVE,5300,531879,531881,Idle,Idle,1.000000
+PRED,5300,531879,531881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5301,531979,531981,Idle,Idle,1.000000
+PRED,5301,531979,531981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 155 us
+LIVE,5302,532079,532081,Idle,Idle,1.000000
+PRED,5302,532079,532081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5303,532179,532181,Idle,Idle,1.000000
+PRED,5303,532179,532181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5304,532279,532281,Idle,Idle,1.000000
+PRED,5304,532279,532281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5305,532379,532381,Idle,Idle,1.000000
+PRED,5305,532379,532381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5306,532479,532481,Idle,Idle,1.000000
+PRED,5306,532479,532481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5307,532579,532581,Idle,Idle,1.000000
+PRED,5307,532579,532581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 154 us
+LIVE,5308,532679,532681,Idle,Idle,1.000000
+PRED,5308,532679,532681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2211 us | AI: 155 us
+LIVE,5309,532779,532781,Idle,Idle,1.000000
+PRED,5309,532779,532781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 154 us
+LIVE,5310,532879,532881,Idle,Idle,1.000000
+PRED,5310,532879,532881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 155 us
+LIVE,5311,532979,532981,Idle,Idle,1.000000
+PRED,5311,532979,532981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5312,533079,533081,Idle,Idle,1.000000
+PRED,5312,533079,533081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 154 us
+LIVE,5313,533179,533181,Idle,Idle,1.000000
+PRED,5313,533179,533181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 154 us
+LIVE,5314,533279,533281,Idle,Idle,1.000000
+PRED,5314,533279,533281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 155 us
+LIVE,5315,533379,533381,Idle,Idle,1.000000
+PRED,5315,533379,533381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5316,533479,533481,Idle,Idle,1.000000
+PRED,5316,533479,533481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5317,533579,533581,Idle,Idle,1.000000
+PRED,5317,533579,533581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,5318,533679,533681,Idle,Idle,1.000000
+PRED,5318,533679,533681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5319,533779,533781,Idle,Idle,1.000000
+PRED,5319,533779,533781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5320,533879,533881,Idle,Idle,1.000000
+PRED,5320,533879,533881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,5321,533979,533981,Idle,Idle,1.000000
+PRED,5321,533979,533981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5322,534079,534081,Idle,Idle,1.000000
+PRED,5322,534079,534081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5323,534179,534181,Idle,Idle,1.000000
+PRED,5323,534179,534181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 155 us
+LIVE,5324,534279,534281,Idle,Idle,1.000000
+PRED,5324,534279,534281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5325,534379,534381,Idle,Idle,1.000000
+PRED,5325,534379,534381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5326,534479,534481,Idle,Idle,1.000000
+PRED,5326,534479,534481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5327,534579,534581,Idle,Idle,1.000000
+PRED,5327,534579,534581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2220 us | AI: 155 us
+LIVE,5328,534679,534681,Idle,Idle,1.000000
+PRED,5328,534679,534681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5329,534779,534781,Idle,Idle,1.000000
+PRED,5329,534779,534781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2214 us | AI: 155 us
+LIVE,5330,534879,534881,Idle,Idle,1.000000
+PRED,5330,534879,534881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 155 us
+LIVE,5331,534979,534981,Idle,Idle,1.000000
+PRED,5331,534979,534981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5332,535079,535081,Idle,Idle,1.000000
+PRED,5332,535079,535081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2212 us | AI: 155 us
+LIVE,5333,535179,535181,Idle,Idle,1.000000
+PRED,5333,535179,535181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2211 us | AI: 156 us
+LIVE,5334,535279,535281,Idle,Idle,0.962500
+PRED,5334,535279,535281,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2221 us | AI: 180 us
+LIVE,5335,535379,535381,Idle,Idle,0.962500
+PRED,5335,535379,535381,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2223 us | AI: 171 us
+LIVE,5336,535479,535481,Idle,Idle,0.962500
+PRED,5336,535479,535481,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2224 us | AI: 179 us
+LIVE,5337,535579,535581,Idle,Idle,0.962500
+PRED,5337,535579,535581,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2238 us | AI: 172 us
+LIVE,5338,535679,535681,Idle,Idle,0.962500
+PRED,5338,535679,535681,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2224 us | AI: 180 us
+LIVE,5339,535779,535781,Idle,Idle,0.962500
+PRED,5339,535779,535781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2236 us | AI: 172 us
+LIVE,5340,535879,535881,Idle,Idle,0.962500
+PRED,5340,535879,535881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2223 us | AI: 180 us
+LIVE,5341,535979,535981,Idle,Idle,0.962500
+PRED,5341,535979,535981,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2231 us | AI: 172 us
+LIVE,5342,536079,536081,Idle,Idle,0.962500
+PRED,5342,536079,536081,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2221 us | AI: 179 us
+LIVE,5343,536179,536181,Idle,Idle,0.962500
+PRED,5343,536179,536181,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2222 us | AI: 171 us
+LIVE,5344,536279,536281,Idle,Idle,0.962500
+PRED,5344,536279,536281,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2232 us | AI: 179 us
+LIVE,5345,536379,536381,Idle,Idle,0.962500
+PRED,5345,536379,536381,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2243 us | AI: 170 us
+LIVE,5346,536479,536481,Idle,Idle,1.000000
+PRED,5346,536479,536481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2234 us | AI: 155 us
+LIVE,5347,536579,536581,Idle,Idle,1.000000
+PRED,5347,536579,536581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2234 us | AI: 154 us
+LIVE,5348,536679,536681,Idle,Idle,1.000000
+PRED,5348,536679,536681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2230 us | AI: 156 us
+LIVE,5349,536779,536781,Idle,Idle,0.962500
+PRED,5349,536779,536781,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2227 us | AI: 179 us
+LIVE,5350,536879,536881,Idle,Idle,0.962500
+PRED,5350,536879,536881,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2235 us | AI: 172 us
+LIVE,5351,536979,536981,Idle,Idle,0.962500
+PRED,5351,536979,536981,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2222 us | AI: 179 us
+LIVE,5352,537079,537081,Idle,Idle,0.962500
+PRED,5352,537079,537081,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2227 us | AI: 171 us
+LIVE,5353,537179,537181,Idle,Idle,0.962500
+PRED,5353,537179,537181,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2212 us | AI: 180 us
+LIVE,5354,537279,537281,Idle,Idle,0.962500
+PRED,5354,537279,537281,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2226 us | AI: 171 us
+LIVE,5355,537379,537381,Idle,Idle,0.962500
+PRED,5355,537379,537381,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2237 us | AI: 178 us
+LIVE,5356,537479,537481,Idle,Idle,1.000000
+PRED,5356,537479,537481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2236 us | AI: 155 us
+LIVE,5357,537579,537581,Idle,Idle,1.000000
+PRED,5357,537579,537581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5358,537679,537681,Idle,Idle,1.000000
+PRED,5358,537679,537681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5359,537779,537781,Idle,Idle,1.000000
+PRED,5359,537779,537781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5360,537879,537881,Idle,Idle,1.000000
+PRED,5360,537879,537881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5361,537979,537981,Idle,Idle,1.000000
+PRED,5361,537979,537981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5362,538079,538081,Idle,Idle,1.000000
+PRED,5362,538079,538081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5363,538179,538181,Idle,Idle,1.000000
+PRED,5363,538179,538181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 154 us
+LIVE,5364,538279,538281,Idle,Idle,1.000000
+PRED,5364,538279,538281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5365,538379,538381,Idle,Idle,1.000000
+PRED,5365,538379,538381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5366,538479,538481,Idle,Idle,1.000000
+PRED,5366,538479,538481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5367,538579,538581,Idle,Idle,1.000000
+PRED,5367,538579,538581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5368,538679,538681,Idle,Idle,1.000000
+PRED,5368,538679,538681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5369,538779,538781,Idle,Idle,1.000000
+PRED,5369,538779,538781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5370,538879,538881,Idle,Idle,1.000000
+PRED,5370,538879,538881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,5371,538979,538981,Idle,Idle,1.000000
+PRED,5371,538979,538981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5372,539079,539081,Idle,Idle,1.000000
+PRED,5372,539079,539081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5373,539179,539181,Idle,Idle,1.000000
+PRED,5373,539179,539181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5374,539279,539281,Idle,Idle,1.000000
+PRED,5374,539279,539281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5375,539379,539381,Idle,Idle,1.000000
+PRED,5375,539379,539381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5376,539479,539481,Idle,Idle,1.000000
+PRED,5376,539479,539481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 96.2% | Feature: 2227 us | AI: 156 us
+LIVE,5377,539579,539581,Idle,Idle,0.962500
+PRED,5377,539579,539581,Idle,Idle,0.962,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 178 us
+LIVE,5378,539679,539681,Idle,Idle,1.000000
+PRED,5378,539679,539681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2235 us | AI: 155 us
+LIVE,5379,539779,539781,Idle,Idle,1.000000
+PRED,5379,539779,539781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5380,539879,539881,Idle,Idle,1.000000
+PRED,5380,539879,539881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5381,539979,539981,Idle,Idle,1.000000
+PRED,5381,539979,539981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5382,540079,540081,Idle,Idle,1.000000
+PRED,5382,540079,540081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5383,540179,540181,Idle,Idle,1.000000
+PRED,5383,540179,540181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5384,540279,540281,Idle,Idle,1.000000
+PRED,5384,540279,540281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5385,540379,540381,Idle,Idle,1.000000
+PRED,5385,540379,540381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5386,540479,540481,Idle,Idle,1.000000
+PRED,5386,540479,540481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,5387,540579,540581,Idle,Idle,1.000000
+PRED,5387,540579,540581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 155 us
+LIVE,5388,540679,540681,Idle,Idle,1.000000
+PRED,5388,540679,540681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5389,540779,540781,Idle,Idle,1.000000
+PRED,5389,540779,540781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 154 us
+LIVE,5390,540879,540881,Idle,Idle,1.000000
+PRED,5390,540879,540881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5391,540979,540981,Idle,Idle,1.000000
+PRED,5391,540979,540981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5392,541079,541081,Idle,Idle,1.000000
+PRED,5392,541079,541081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2231 us | AI: 154 us
+LIVE,5393,541179,541181,Idle,Idle,1.000000
+PRED,5393,541179,541181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5394,541279,541281,Idle,Idle,1.000000
+PRED,5394,541279,541281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 155 us
+LIVE,5395,541379,541381,Idle,Idle,1.000000
+PRED,5395,541379,541381,Idle,Idle,1.000,0
+========================================
+[V0.12.0 FREERTOS ADVANCED]
+========================================
+[RTOS Configuration]
+Core mode       : 2
+Priority mode   : 0
+Button mode     : 1
+Sensor priority : 3
+AI priority     : 2
+[Sensor Performance]
+Uptime          : 541 s
+Sample rate     : 50.00 Hz
+Read attempts   : 27002
+Valid samples   : 27002
+Invalid samples : 0
+Timing errors   : 0
+Jitter avg      : 0.60 us
+Jitter max      : 1533 us
+[Queue Performance]
+Queue capacity  : 64
+Queue depth     : 0
+Queue peak      : 4
+Queue drops     : 0
+Queue drop rate : 0.000%
+[AI Performance]
+Window samples  : 30
+Window duration : 600 ms
+AI update rate  : 10.00 Hz
+Predictions     : 5395
+Low confidence  : 0.96%
+Raw Unknown     : 0.98%
+Output Unknown  : 1.67%
+Feature avg     : 2225.47 us
+Feature min     : 2194 us
+Feature max     : 2481 us
+Inference avg   : 177.54 us
+Inference min   : 150 us
+Inference max   : 1142 us
+Compute avg     : 2.40 ms
+[Mutex Performance]
+Mutex calls     : 16357
+Mutex wait avg  : 302.71 us
+Mutex wait max  : 72393 us
+[Semaphore Performance]
+Semaphore wakes : 1
+Button polls    : 0
+Button presses  : 0
+[Memory Performance]
+Free heap       : 316636 bytes
+Min free heap   : 311056 bytes
+Sensor stack HWM: 2488
+AI stack HWM    : 6060
+LED stack HWM   : 704
+Monitor HWM     : 552
+Button HWM      : 1344
+[Gesture Distribution]
+Idle            : 4974
+Vertical        : 67
+Horizontal      : 180
+Circle          : 84
+Unknown         : 90
+[Motion Beat]
+Continuous AI   : ENABLED
+Motion lock     : DISABLED
+FSM rearm       : DISABLED
+========================================
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+RTOS,541419,2,0,1,50.000,10.000,2225.470,177.542,0,0,0,4,302.713,72393,1,0,0,316636,1533
+LIVE,5396,541479,541481,Idle,Idle,1.000000
+JITTER,541419,0.597,1533
+PRED,5396,541479,541481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5397,541579,541581,Idle,Idle,1.000000
+PRED,5397,541579,541581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5398,541679,541681,Idle,Idle,1.000000
+PRED,5398,541679,541681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 154 us
+LIVE,5399,541779,541781,Idle,Idle,1.000000
+PRED,5399,541779,541781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,5400,541879,541881,Idle,Idle,1.000000
+PRED,5400,541879,541881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5401,541979,541981,Idle,Idle,1.000000
+PRED,5401,541979,541981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 155 us
+LIVE,5402,542079,542081,Idle,Idle,1.000000
+PRED,5402,542079,542081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5403,542179,542181,Idle,Idle,1.000000
+PRED,5403,542179,542181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,5404,542279,542281,Idle,Idle,1.000000
+PRED,5404,542279,542281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5405,542379,542381,Idle,Idle,1.000000
+PRED,5405,542379,542381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5406,542479,542481,Idle,Idle,1.000000
+PRED,5406,542479,542481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 155 us
+LIVE,5407,542579,542581,Idle,Idle,1.000000
+PRED,5407,542579,542581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 155 us
+LIVE,5408,542679,542681,Idle,Idle,1.000000
+PRED,5408,542679,542681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5409,542779,542781,Idle,Idle,1.000000
+PRED,5409,542779,542781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2215 us | AI: 155 us
+LIVE,5410,542879,542881,Idle,Idle,1.000000
+PRED,5410,542879,542881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5411,542979,542981,Idle,Idle,1.000000
+PRED,5411,542979,542981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2204 us | AI: 154 us
+LIVE,5412,543079,543081,Idle,Idle,1.000000
+PRED,5412,543079,543081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5413,543179,543181,Idle,Idle,1.000000
+PRED,5413,543179,543181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2213 us | AI: 155 us
+LIVE,5414,543279,543281,Idle,Idle,1.000000
+PRED,5414,543279,543281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2216 us | AI: 155 us
+LIVE,5415,543379,543381,Idle,Idle,1.000000
+PRED,5415,543379,543381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2213 us | AI: 155 us
+LIVE,5416,543479,543481,Idle,Idle,1.000000
+PRED,5416,543479,543481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 155 us
+LIVE,5417,543579,543581,Idle,Idle,1.000000
+PRED,5417,543579,543581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2212 us | AI: 154 us
+LIVE,5418,543679,543681,Idle,Idle,1.000000
+PRED,5418,543679,543681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 155 us
+LIVE,5419,543779,543781,Idle,Idle,1.000000
+PRED,5419,543779,543781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us
+LIVE,5420,543879,543881,Idle,Idle,1.000000
+PRED,5420,543879,543881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2214 us | AI: 154 us
+LIVE,5421,543979,543981,Idle,Idle,1.000000
+PRED,5421,543979,543981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 155 us
+LIVE,5422,544079,544081,Idle,Idle,1.000000
+PRED,5422,544079,544081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 154 us
+LIVE,5423,544179,544181,Idle,Idle,1.000000
+PRED,5423,544179,544181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5424,544279,544281,Idle,Idle,1.000000
+PRED,5424,544279,544281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5425,544379,544381,Idle,Idle,1.000000
+PRED,5425,544379,544381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5426,544479,544481,Idle,Idle,1.000000
+PRED,5426,544479,544481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 154 us
+LIVE,5427,544579,544581,Idle,Idle,1.000000
+PRED,5427,544579,544581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5428,544679,544681,Idle,Idle,1.000000
+PRED,5428,544679,544681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 155 us
+LIVE,5429,544779,544781,Idle,Idle,1.000000
+PRED,5429,544779,544781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5430,544879,544881,Idle,Idle,1.000000
+PRED,5430,544879,544881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2218 us | AI: 155 us
+LIVE,5431,544979,544981,Idle,Idle,1.000000
+PRED,5431,544979,544981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2222 us | AI: 155 us
+LIVE,5432,545079,545081,Idle,Idle,1.000000
+PRED,5432,545079,545081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,5433,545179,545181,Idle,Idle,1.000000
+PRED,5433,545179,545181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2215 us | AI: 155 us
+LIVE,5434,545279,545281,Idle,Idle,1.000000
+PRED,5434,545279,545281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 154 us
+LIVE,5435,545379,545381,Idle,Idle,1.000000
+PRED,5435,545379,545381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5436,545479,545481,Idle,Idle,1.000000
+PRED,5436,545479,545481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 155 us
+LIVE,5437,545579,545581,Idle,Idle,1.000000
+PRED,5437,545579,545581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2221 us | AI: 155 us
+LIVE,5438,545679,545681,Idle,Idle,1.000000
+PRED,5438,545679,545681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5439,545779,545781,Idle,Idle,1.000000
+PRED,5439,545779,545781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2236 us | AI: 155 us
+LIVE,5440,545879,545881,Idle,Idle,1.000000
+PRED,5440,545879,545881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5441,545979,545981,Idle,Idle,1.000000
+PRED,5441,545979,545981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2226 us | AI: 154 us
+LIVE,5442,546079,546081,Idle,Idle,1.000000
+PRED,5442,546079,546081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2223 us | AI: 154 us
+LIVE,5443,546179,546181,Idle,Idle,1.000000
+PRED,5443,546179,546181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5444,546279,546281,Idle,Idle,1.000000
+PRED,5444,546279,546281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2230 us | AI: 154 us
+LIVE,5445,546379,546381,Idle,Idle,1.000000
+PRED,5445,546379,546381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2224 us | AI: 155 us
+LIVE,5446,546479,546481,Idle,Idle,1.000000
+PRED,5446,546479,546481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 154 us
+LIVE,5447,546579,546581,Idle,Idle,1.000000
+PRED,5447,546579,546581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2219 us | AI: 154 us
+LIVE,5448,546679,546681,Idle,Idle,1.000000
+PRED,5448,546679,546681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 154 us
+LIVE,5449,546779,546781,Idle,Idle,1.000000
+PRED,5449,546779,546781,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 155 us
+LIVE,5450,546879,546881,Idle,Idle,1.000000
+PRED,5450,546879,546881,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2228 us | AI: 154 us
+LIVE,5451,546979,546981,Idle,Idle,1.000000
+PRED,5451,546979,546981,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2233 us | AI: 154 us
+LIVE,5452,547079,547081,Idle,Idle,1.000000
+PRED,5452,547079,547081,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5453,547179,547181,Idle,Idle,1.000000
+PRED,5453,547179,547181,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2227 us | AI: 155 us
+LIVE,5454,547279,547281,Idle,Idle,1.000000
+PRED,5454,547279,547281,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+LIVE,5455,547379,547381,Idle,Idle,1.000000
+PRED,5455,547379,547381,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5456,547479,547481,Idle,Idle,1.000000
+PRED,5456,547479,547481,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2229 us | AI: 154 us
+LIVE,5457,547579,547581,Idle,Idle,1.000000
+PRED,5457,547579,547581,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2232 us | AI: 155 us
+LIVE,5458,547679,547681,Idle,Idle,1.000000
+PRED,5458,547679,547681,Idle,Idle,1.000,0
+Raw: Idle | Output: Idle | Conf: 100.0% | Feature: 2225 us | AI: 155 us

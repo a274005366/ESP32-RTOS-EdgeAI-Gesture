@@ -1,0 +1,10 @@
+﻿song_ms,gesture,expected,result,latency_ms,confidence,note_index,score,combo,accuracy,total_bonus,max_combo,correct_count,wrong_count,miss_count,ai_prediction_id,device_sample_ms,device_prediction_ms,ai_window_ms,live_packets,stale_packets,duplicate_packets
+4285,-,Vertical,MISS,0,0,1,0,0,0.0,0,0,0,0,1,10205,1022360,1022362,600,42,0,0
+5494,-,Horizontal,MISS,0,0,2,0,0,0.0,0,0,0,0,2,10218,1023660,1023662,600,55,0,0
+6745,-,Vertical,MISS,0,0,3,0,0,0.0,0,0,0,0,3,10230,1024860,1024862,600,67,0,0
+7985,-,Circle,MISS,0,0,4,0,0,0.0,0,0,0,0,4,10242,1026060,1026062,600,79,0,0
+9225,-,Horizontal,MISS,0,0,5,0,0,0.0,0,0,0,0,5,10255,1027360,1027362,600,92,0,0
+10446,-,Vertical,MISS,0,0,6,0,0,0.0,0,0,0,0,6,10267,1028560,1028562,600,104,0,0
+11697,-,Horizontal,MISS,0,0,7,0,0,0.0,0,0,0,0,7,10280,1029860,1029862,600,117,0,0
+12948,-,Circle,MISS,0,0,8,0,0,0.0,0,0,0,0,8,10292,1031060,1031062,600,129,0,0
+14186,-,Vertical,MISS,0,0,9,0,0,0.0,0,0,0,0,9,10304,1032260,1032262,600,141,0,0
