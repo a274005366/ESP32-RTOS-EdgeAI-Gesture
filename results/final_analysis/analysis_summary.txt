@@ -1,0 +1,26 @@
+
+V0.13.0 FINAL EXPERIMENT REPORT
+========================================
+
+Official RTOS configurations:
+A: Dual Core / Normal Priority / Semaphore
+B: Single Core / Normal Priority / Semaphore
+C: Dual Core / High Priority / Semaphore
+D: Dual Core / Normal Priority / Polling
+
+Dual-core observed computation reduction:
+3.699%
+
+High-priority observed computation reduction:
+1.358%
+
+Final selected configuration: C
+
+IMPORTANT LIMITATIONS
+----------------------------------------
+RTOS values use the last record of each run.
+Several metrics are cumulative since boot.
+Uptime and motion workload may differ.
+Observed differences do not establish causality.
+Countdown error is measured at the UART receiver.
+Periodic polling counters exclude release checks.

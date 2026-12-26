@@ -1,0 +1,50 @@
+
+FINAL EDGE AI MODEL ANALYSIS
+========================================
+
+Selected model: W30
+
+Window size: 30 samples
+Nominal window duration: 600 ms
+
+Overall accuracy:
+94.67%
+
+Game gesture accuracy:
+96.67%
+
+Transition success rate:
+100.00%
+
+Median transition latency:
+600 ms
+
+P95 transition latency:
+700 ms
+
+Median latency reduction vs W100:
+60.00%
+
+P95 latency reduction vs W100:
+65.00%
+
+Model selection score:
+0.917222
+
+Random Forest nodes:
+1014
+
+Idle false trigger rate:
+0.00%
+
+Unknown false trigger rate:
+15.56%
+
+LIMITATIONS
+----------------------------------------
+Window duration is not end-to-end latency.
+Transition latency is not CPU inference time.
+Model selection scores depend on evaluation criteria.
+The W30 score advantage over W20 and W25 is small.
+These results are from the model comparison dataset.
+They should not be interpreted as live game accuracy.

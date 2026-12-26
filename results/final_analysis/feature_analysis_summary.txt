@@ -1,0 +1,17 @@
+FEATURE IMPORTANCE ANALYSIS
+========================================
+Feature count: 36
+Importance sum: 1.000000
+
+Sensor importance:
+sensor_type
+Accelerometer    41.289566
+Gyroscope        58.710434
+
+LIMITATIONS
+----------------------------------------
+Source: results/feature_importance.csv
+The exact source model version is unverified.
+Do not attribute these values to W30 without verification.
+Sensor grouping is based on feature name prefixes.
+Feature importance does not establish causality.
